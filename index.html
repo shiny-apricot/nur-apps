@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nur Ekosistemi — Resmi İndirme ve Otomatik Güncelleme Merkezi</title>
+  <meta name="description" content="Nur Kalkanı, Nur Browser ve YtLow için resmi, reklamsız, SHA-256 doğrulamalı Android APK indirme ve otomatik güncelleme merkezi." />
+  <style>
+    :root {
+      --bg: #0b1116;
+      --surface: #121a21;
+      --surface-2: #18232c;
+      --border: #243442;
+      --text: #f1f5f9;
+      --muted: #9fb0c2;
+      --primary: #10b981;
+      --primary-ink: #042f2e;
+      --accent: #38bdf8;
+      --warn-bg: #2a2112;
+      --warn-text: #fde68a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #0f2523 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 28px 18px 56px;
+    }
+    header {
+      text-align: center;
+      padding: 20px 0 28px;
+    }
+    .pill {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #6ee7b7;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(26px, 5vw, 38px);
+      letter-spacing: -0.02em;
+    }
+    .sub {
+      margin: 0 auto;
+      max-width: 640px;
+      color: var(--muted);
+      font-size: 15.5px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .app-title {
+      font-size: 20px;
+      font-weight: 700;
+      margin: 0;
+    }
+    .ver {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      color: #6ee7b7;
+      border: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    .desc {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0 0 14px;
+    }
+    .features {
+      margin: 0 0 18px;
+      padding-left: 18px;
+      color: #cbd5e1;
+      font-size: 13.5px;
+    }
+    .features li { margin-bottom: 5px; }
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 14.5px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+    .btn:active { transform: scale(0.99); }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--primary-ink);
+    }
+    .btn-secondary {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      font-weight: 600;
+      font-size: 13.5px;
+    }
+    .meta {
+      margin-top: 10px;
+      font-size: 12px;
+      color: var(--muted);
+      word-break: break-all;
+    }
+    .info-box {
+      margin-top: 26px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .info-box h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+    }
+    .steps {
+      margin: 0;
+      padding-left: 20px;
+      color: #cbd5e1;
+      font-size: 14px;
+    }
+    .steps li { margin-bottom: 8px; }
+    .note {
+      margin-top: 16px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      font-size: 13.5px;
+      border: 1px solid rgba(253, 230, 138, 0.25);
+    }
+    footer {
+      margin-top: 36px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="pill">Reklamsız · İzleyicisiz · SHA-256 Doğrulamalı · Otomatik Güncellemeli</div>
+      <h1>Nur Ekosistemi</h1>
+      <p class="sub">
+        Dijital huzur, aile güvenliği ve odaklanma için geliştirilmiş 3 bağımsız Android uygulaması.
+        Bir kez kurduğunuzda her uygulama yeni sürümleri uygulama içinden tek dokunuşla otomatik günceller.
+      </p>
+    </header>
+
+    <main class="grid" id="appsGrid">
+      <!-- Nur Kalkani -->
+      <article class="card" data-app="nur-kalkani">
+        <div>
+          <div class="card-head">
+            <h2 class="app-title">🛡️ Nur Kalkanı</h2>
+            <span class="ver" id="ver-nur-kalkani">v3.5.0</span>
+          </div>
+          <p class="desc">Sistem düzeyinde dijital koruma, Aile DNS, uygulama/vakit kilidi ve Sorumluluk Ortağı.</p>
+          <ul class="features">
+            <li>Gece Değişiklik Yasağı &amp; Bilişsel Sürtünme</li>
+            <li>En az 2 farklı türden koruma + E-posta OTP / Google Girişi</li>
+            <li>Shorts, Reels ve WhatsApp Durum kalkanı</li>
+            <li>Uygulama içi otomatik güncelleme (SHA-256 doğrulamalı)</li>
+          </ul>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" id="dl-nur-kalkani" href="https://github.com/shiny-apricot/nur-apps/releases">Evrensel APK İndir</a>
+          <a class="btn btn-secondary" id="rel-nur-kalkani" href="https://github.com/shiny-apricot/nur-apps/releases">Sürüm Notları &amp; SHA-256</a>
+          <div class="meta" id="meta-nur-kalkani">Android 7.0+ · Evrensel APK (&lt;10 MB)</div>
+        </div>
+      </article>
+
+      <!-- Nur Browser -->
+      <article class="card" data-app="nur-browser">
+        <div>
+          <div class="card-head">
+            <h2 class="app-title">🌐 Nur Browser</h2>
+            <span class="ver" id="ver-nur-browser">v2.2.1</span>
+          </div>
+          <p class="desc">Cihaz içi yapay zekâ görsel/video filtreli, reklam engelleyicili ve veri tasarruflu güvenli tarayıcı.</p>
+          <ul class="features">
+            <li>%100 cihaz içi yapay zekâ koruma (0 bulut tarama)</li>
+            <li>Veri tasarrufu, ekran süresi &amp; WhatsApp Web desteği</li>
+            <li>Nur Kalkanı Ortak İsteği Onayla (E-posta OTP / Google)</li>
+            <li>Uygulama içi tek dokunuşla otomatik güncelleme</li>
+          </ul>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" id="dl-nur-browser" href="https://github.com/shiny-apricot/nur-apps/releases">APK İndir (64-bit Önerilen)</a>
+          <a class="btn btn-secondary" id="dl32-nur-browser" href="https://github.com/shiny-apricot/nur-apps/releases">Eski Cihazlar (32-bit APK)</a>
+          <div class="meta" id="meta-nur-browser">Android 7.0+ · arm64-v8a / armeabi-v7a</div>
+        </div>
+      </article>
+
+      <!-- YtLow -->
+      <article class="card" data-app="ytlow">
+        <div>
+          <div class="card-head">
+            <h2 class="app-title">🎬 YtLow</h2>
+            <span class="ver" id="ver-ytlow">v2.1.2</span>
+          </div>
+          <p class="desc">Düşük veri tüketimli, reklamsız, arka plan oynatmalı çevrimdışı ders ve video oynatıcı.</p>
+          <ul class="features">
+            <li>Düşük çözünürlük &amp; ses-only indirme ile yüksek veri tasarrufu</li>
+            <li>Ekran kapalıyken arka planda oynatma &amp; kaldığın yerden devam</li>
+            <li>Oynatma listesi gruplama ve tam ekran ders oynatıcı</li>
+            <li>Uygulama içi otomatik güncelleme desteği</li>
+          </ul>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" id="dl-ytlow" href="https://github.com/shiny-apricot/nur-apps/releases">APK İndir (64-bit Önerilen)</a>
+          <a class="btn btn-secondary" id="dl32-ytlow" href="https://github.com/shiny-apricot/nur-apps/releases">Eski Cihazlar (32-bit APK)</a>
+          <div class="meta" id="meta-ytlow">Android 7.0+ · arm64-v8a / armeabi-v7a</div>
+        </div>
+      </article>
+    </main>
+
+    <section class="info-box">
+      <h2>Nasıl Kurulur ve Otomatik Güncellenir?</h2>
+      <ol class="steps">
+        <li>Yukarıdan istediğiniz uygulamanın <strong>APK İndir</strong> butonuna dokunun (modern telefonların neredeyse tamamı <strong>64-bit</strong> sürümü kullanır).</li>
+        <li>İnen APK dosyasına dokunun; Android ilk kez sorarsa <strong>"Bu kaynaktan yüklemeye izin ver"</strong> seçeneğini açıp <strong>Yükle</strong> deyin.</li>
+        <li><strong>Otomatik Güncelleme:</strong> Yeni sürüm çıktığında uygulamalar otomatik olarak bildirir; Ayarlar → <strong>Güncelleme Kontrol Et</strong> ile tek dokunuşta yeni sürüm indirilir ve SHA-256 doğrulamasıyla kurulur.</li>
+      </ol>
+      <div class="note">
+        <strong>İpucu:</strong> Tüm uygulamalar Google Play Store'a çıkana kadar doğrudan bu sayfadan ve uygulama içi güncelleyiciden güvenle dağıtılmaktadır. Makine-okunur sürüm akışı: <a href="./releases.json" style="color:#fde68a;">releases.json</a>.
+      </div>
+    </section>
+
+    <footer>
+      <a href="./privacy.html">Gizlilik Politikası (Privacy Policy)</a>
+      <a href="./releases.json">Otomatik Güncelleme JSON Akışı</a>
+      <a href="https://github.com/shiny-apricot/nur-apps/releases">Tüm Sürümler (GitHub Releases)</a>
+    </footer>
+  </div>
+
+  <script>
+    (async function hydrateReleases() {
+      try {
+        const res = await fetch('./releases.json', { cache: 'no-cache' });
+        if (!res.ok) return;
+        const data = await res.json();
+        const apps = data.apps || {};
+        for (const [key, info] of Object.entries(apps)) {
+          const verEl = document.getElementById('ver-' + key);
+          if (verEl && info.version) verEl.textContent = 'v' + info.version.replace(/^v/, '');
+          const dlEl = document.getElementById('dl-' + key);
+          if (dlEl && info.primary_apk_url) dlEl.href = info.primary_apk_url;
+          const dl32El = document.getElementById('dl32-' + key);
+          if (dl32El && info.arm32_apk_url) dl32El.href = info.arm32_apk_url;
+          const relEl = document.getElementById('rel-' + key);
+          if (relEl && info.release_url) relEl.href = info.release_url;
+          const metaEl = document.getElementById('meta-' + key);
+          if (metaEl && info.published_at) {
+            const d = info.published_at.slice(0, 10);
+            const sizeTxt = info.primary_size_mb ? ' · ' + info.primary_size_mb + ' MB' : '';
+            metaEl.textContent = 'Güncel: ' + d + sizeTxt + ' · SHA-256 doğrulamalı';
+          }
+        }
+      } catch (_) {}
+    })();
+  </script>
+</body>
+</html>
