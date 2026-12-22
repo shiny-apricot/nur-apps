@@ -4,85 +4,67 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#0a1015" />
-  <title>Nur Ekosistemi — Dikkatinizi, Mahremiyetinizi ve İnternet Paketinizi Geri Kazanın</title>
-  <meta name="description" content="Reklamsız, aboneliksiz ve telefonunuzun içinde çalışan 3 ücretsiz Android uygulaması + Linux aracı: Nur Kalkanı (Shorts/Reels engeli, zararlı site filtresi, Güvenilir Ortağım QR onayı), Nur Browser (cihaz içi görüntü koruması ve veri tasarrufu), YtLow (reklamsız çevrimdışı YouTube)." />
+  <title>Nur Ekosistemi — Telefon ve Bilgisayarınız İçin Sade Koruma</title>
+  <meta name="description" content="Reklamsız, ücretsiz ve anlaşılır dijital koruma araçları: Nur Kalkanı, Nur Browser, YtLow ve Nur Kalkan (Linux). Telefonunuzu daha huzurlu kullanın." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="tr_TR" />
-  <meta property="og:title" content="Nur Ekosistemi — Dikkatinizi, Mahremiyetinizi ve Paketinizi Koruyun" />
-  <meta property="og:description" content="Ücretsiz, reklamsız ve takip etmeyen dijital koruma araçları: Nur Kalkanı, Nur Browser, YtLow ve Nur Kalkan Linux." />
+  <meta property="og:title" content="Nur Ekosistemi — Telefon ve Bilgisayarınız İçin Sade Koruma" />
+  <meta property="og:description" content="Kısa videoları kapatan, uygunsuz görüntüleri cihaz içinde bulanıklaştıran ve dersleri reklamsız izleten ücretsiz araçlar." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a1015'/%3E%3Cpath d='M32 8l20 8v15c0 13.5-8.4 23.8-20 27-11.6-3.2-20-13.5-20-27V16l20-8z' fill='%2310b981'/%3E%3Cpath d='M24 32l6 6 11-12' stroke='%23042f2e' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
   <style>
     :root {
-      --bg: #0a1015;
-      --surface: #121a22;
-      --surface-2: #18232e;
-      --border: #253647;
+      --bg: #0b1116;
+      --surface: #131c24;
+      --surface-2: #1b2733;
+      --border: #2a3c4d;
       --text: #f1f5f9;
-      --muted: #a9b9ca;
+      --muted: #cbd5e1;
       --primary: #10b981;
       --primary-ink: #042f2e;
       --primary-soft: rgba(16, 185, 129, 0.14);
       --accent: #38bdf8;
-      --warn-bg: #2a2112;
+      --warn-bg: #261f12;
       --warn-text: #fde68a;
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after { transition: none !important; }
-    }
     body {
       margin: 0;
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      background: radial-gradient(circle at top center, #0d2a25 0%, var(--bg) 46%);
+      background: radial-gradient(circle at top center, #0e2c26 0%, var(--bg) 42%);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.65;
       min-height: 100vh;
     }
     a:focus-visible, button:focus-visible, summary:focus-visible {
       outline: 2px solid var(--accent);
       outline-offset: 2px;
     }
-    .wrap {
-      max-width: 1040px;
-      margin: 0 auto;
-      padding: 26px 18px 68px;
-    }
-    header {
-      text-align: center;
-      padding: 20px 0 24px;
-    }
+    .wrap { max-width: 1020px; margin: 0 auto; padding: 24px 18px 64px; }
+    header { text-align: center; padding: 24px 0 20px; }
     .pill {
       display: inline-block;
       padding: 6px 14px;
       border-radius: 999px;
       background: var(--primary-soft);
-      border: 1px solid rgba(16, 185, 129, 0.42);
+      border: 1px solid rgba(16, 185, 129, 0.45);
       color: #6ee7b7;
-      font-size: 13px;
+      font-size: 13.5px;
       font-weight: 600;
       margin-bottom: 14px;
     }
-    .eyebrow {
-      margin: 0 auto 10px;
-      max-width: 620px;
-      color: #7dd3fc;
-      font-size: 15px;
-      font-weight: 600;
-    }
     h1 {
-      margin: 0 auto 14px;
-      max-width: 820px;
-      font-size: clamp(27px, 4.9vw, 42px);
-      line-height: 1.16;
+      margin: 0 auto 12px;
+      max-width: 780px;
+      font-size: clamp(28px, 5vw, 42px);
+      line-height: 1.18;
       letter-spacing: -0.02em;
     }
     .sub {
       margin: 0 auto;
-      max-width: 700px;
+      max-width: 650px;
       color: var(--muted);
-      font-size: 16px;
+      font-size: 17px;
     }
     .hero-cta {
       display: flex;
@@ -91,57 +73,46 @@
       gap: 10px;
       margin-top: 22px;
     }
-    .trust-strip {
+    .example-row {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 10px;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
       margin-top: 26px;
       text-align: left;
     }
-    .trust-item {
-      background: rgba(18, 26, 34, 0.9);
+    .example-card {
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 13px 15px;
-      font-size: 13.5px;
-      color: #cbd5e1;
+      border-radius: 16px;
+      padding: 16px;
     }
-    .trust-item strong {
-      display: block;
-      color: #6ee7b7;
+    .example-card .quote {
+      margin: 0 0 6px;
+      font-size: 15px;
+      font-weight: 600;
+      color: #f8fafc;
+    }
+    .example-card .ans {
+      margin: 0;
       font-size: 14px;
-      margin-bottom: 3px;
+      color: #6ee7b7;
     }
 
-    .section-head {
-      margin: 38px 0 14px;
-    }
-    .section-head h2 {
-      margin: 0 0 4px;
-      font-size: clamp(20px, 3vw, 25px);
-    }
-    .section-head p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 14.5px;
-    }
-    .persona-tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 14px;
-    }
+    .section-head { margin: 40px 0 14px; }
+    .section-head h2 { margin: 0 0 4px; font-size: clamp(21px, 3vw, 26px); }
+    .section-head p { margin: 0; color: var(--muted); font-size: 15px; }
+
+    .persona-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
     .ptab {
       background: var(--surface);
-      color: #d6e2ef;
+      color: #e2e8f0;
       border: 1px solid var(--border);
       border-radius: 999px;
       padding: 10px 15px;
       min-height: 44px;
-      font-size: 13.5px;
+      font-size: 14px;
       font-weight: 600;
       cursor: pointer;
-      transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
     }
     .ptab[aria-selected="true"] {
       background: var(--primary);
@@ -158,32 +129,19 @@
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 18px;
     }
-    .persona-box h3 {
-      margin: 0 0 8px;
-      font-size: 15.5px;
-      color: #6ee7b7;
-    }
-    .persona-box p {
-      margin: 0 0 10px;
-      color: #e2e8f0;
-      font-size: 14.5px;
-    }
-    .persona-list {
-      margin: 0;
-      padding-left: 18px;
-      color: #cbd5e1;
-      font-size: 14px;
-    }
-    .persona-list li { margin-bottom: 7px; }
+    .persona-box h3 { margin: 0 0 8px; font-size: 16px; color: #6ee7b7; }
+    .persona-box p { margin: 0 0 10px; font-size: 15px; color: #f1f5f9; }
+    .persona-list { margin: 0; padding-left: 18px; font-size: 14.5px; color: #e2e8f0; }
+    .persona-list li { margin-bottom: 8px; }
     .rec-badge {
       display: inline-block;
       margin-top: 8px;
-      padding: 6px 12px;
+      padding: 7px 12px;
       border-radius: 999px;
       background: var(--surface-2);
-      border: 1px solid rgba(56, 189, 248, 0.45);
+      border: 1px solid rgba(56, 189, 248, 0.5);
       color: #7dd3fc;
-      font-size: 12.5px;
+      font-size: 13.5px;
       font-weight: 600;
     }
 
@@ -197,14 +155,14 @@
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 18px;
-      padding: 21px;
+      padding: 22px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
     }
     .card-featured {
-      border-color: rgba(16, 185, 129, 0.6);
-      box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.16);
+      border-color: rgba(16, 185, 129, 0.7);
+      box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.18);
     }
     .card-head {
       display: flex;
@@ -213,11 +171,7 @@
       gap: 10px;
       margin-bottom: 6px;
     }
-    .app-title {
-      font-size: 20px;
-      font-weight: 700;
-      margin: 0;
-    }
+    .app-title { font-size: 21px; font-weight: 700; margin: 0; }
     .ver {
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 12.5px;
@@ -229,29 +183,11 @@
       border: 1px solid var(--border);
       white-space: nowrap;
     }
-    .who-tag {
-      font-size: 12.5px;
-      font-weight: 600;
-      color: #7dd3fc;
-      margin: 0 0 8px;
-    }
-    .desc {
-      color: var(--muted);
-      font-size: 14px;
-      margin: 0 0 14px;
-    }
-    .features {
-      margin: 0 0 18px;
-      padding-left: 18px;
-      color: #cbd5e1;
-      font-size: 13.5px;
-    }
-    .features li { margin-bottom: 7px; }
-    .actions {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
+    .who-tag { font-size: 13.5px; font-weight: 600; color: #7dd3fc; margin: 0 0 8px; }
+    .desc { color: var(--muted); font-size: 14.5px; margin: 0 0 14px; }
+    .features { margin: 0 0 18px; padding-left: 18px; color: #e2e8f0; font-size: 14px; }
+    .features li { margin-bottom: 8px; }
+    .actions { display: flex; flex-direction: column; gap: 8px; }
     .btn {
       display: inline-flex;
       align-items: center;
@@ -259,52 +195,68 @@
       min-height: 48px;
       padding: 10px 16px;
       border-radius: 12px;
-      font-size: 14.5px;
+      font-size: 15px;
       font-weight: 700;
       text-decoration: none;
-      transition: transform 0.12s ease, opacity 0.12s ease;
+      border: none;
+      cursor: pointer;
     }
-    .btn:active { transform: scale(0.99); }
-    .btn-primary {
-      background: var(--primary);
-      color: var(--primary-ink);
-    }
+    .btn-primary { background: var(--primary); color: var(--primary-ink); }
     .btn-secondary {
       background: var(--surface-2);
       color: var(--text);
-      border: 1px solid var(--border);
+      border: 1px solid #475d73;
       font-weight: 600;
       font-size: 13.5px;
     }
-    .meta {
-      margin-top: 8px;
-      font-size: 12px;
-      color: var(--muted);
-      word-break: break-word;
-    }
+    .meta { margin-top: 8px; font-size: 12.5px; color: #cbd5e1; word-break: break-word; }
     .meta a { color: var(--accent); text-decoration: none; }
     .meta a:hover { text-decoration: underline; }
 
-    .linux-banner {
-      margin-top: 16px;
+    .linux-card {
+      margin-top: 18px;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 18px;
-      padding: 20px;
+      padding: 22px;
+    }
+    .linux-grid {
       display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-top: 12px;
+    }
+    .cmd-box {
+      display: flex;
       align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: #090e13;
+      border: 1px solid #33485c;
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin: 8px 0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      color: #a7f3d0;
+      overflow-x: auto;
     }
-    @media (max-width: 720px) {
-      .linux-banner { grid-template-columns: 1fr; }
+    .copy-btn {
+      flex-shrink: 0;
+      background: #1b2733;
+      color: #f1f5f9;
+      border: 1px solid #475d73;
+      border-radius: 8px;
+      padding: 6px 10px;
+      min-height: 36px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
     }
-    .linux-banner h3 { margin: 0 0 6px; font-size: 18px; }
-    .linux-banner p { margin: 0; color: var(--muted); font-size: 14px; }
 
     .flow-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
       gap: 14px;
       margin-top: 14px;
     }
@@ -316,48 +268,16 @@
     }
     .flow-step {
       display: inline-block;
-      font-size: 12px;
+      font-size: 12.5px;
       font-weight: 700;
       color: var(--primary-ink);
       background: var(--primary);
       border-radius: 999px;
-      padding: 2px 10px;
+      padding: 3px 10px;
       margin-bottom: 8px;
     }
-    .flow-card h3 {
-      margin: 0 0 6px;
-      font-size: 15.5px;
-    }
-    .flow-card p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 13.5px;
-    }
-
-    .compare-wrap {
-      overflow-x: auto;
-      margin-top: 14px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-    }
-    table.compare {
-      width: 100%;
-      border-collapse: collapse;
-      min-width: 560px;
-      font-size: 13.5px;
-    }
-    table.compare th, table.compare td {
-      padding: 12px 14px;
-      text-align: left;
-      border-bottom: 1px solid var(--border);
-    }
-    table.compare th {
-      color: #6ee7b7;
-      background: var(--surface-2);
-      font-weight: 700;
-    }
-    table.compare tr:last-child td { border-bottom: none; }
+    .flow-card h3 { margin: 0 0 6px; font-size: 16px; }
+    .flow-card p { margin: 0; color: var(--muted); font-size: 14px; }
 
     .info-box {
       margin-top: 26px;
@@ -366,25 +286,17 @@
       border-radius: 16px;
       padding: 20px;
     }
-    .info-box h2 {
-      margin: 0 0 10px;
-      font-size: 18.5px;
-    }
-    .steps {
-      margin: 0;
-      padding-left: 20px;
-      color: #cbd5e1;
-      font-size: 14px;
-    }
+    .info-box h2 { margin: 0 0 10px; font-size: 19px; }
+    .steps { margin: 0; padding-left: 20px; color: #e2e8f0; font-size: 14.5px; }
     .steps li { margin-bottom: 8px; }
     .note {
-      margin-top: 16px;
+      margin-top: 14px;
       padding: 12px 14px;
       border-radius: 12px;
       background: var(--warn-bg);
       color: var(--warn-text);
       font-size: 13.5px;
-      border: 1px solid rgba(253, 230, 138, 0.28);
+      border: 1px solid rgba(253, 230, 138, 0.35);
     }
     details.faq {
       background: var(--surface);
@@ -396,7 +308,7 @@
     details.faq summary {
       cursor: pointer;
       font-weight: 700;
-      font-size: 14.5px;
+      font-size: 15px;
       color: var(--text);
       list-style: none;
       display: flex;
@@ -405,23 +317,15 @@
       gap: 10px;
     }
     details.faq summary::-webkit-details-marker { display: none; }
-    details.faq summary::after {
-      content: "+";
-      color: #6ee7b7;
-      font-size: 18px;
-      font-weight: 700;
-    }
+    details.faq summary::after { content: "+"; color: #6ee7b7; font-size: 19px; font-weight: 700; }
     details.faq[open] summary::after { content: "−"; }
-    details.faq p {
-      margin: 10px 0 0;
-      color: var(--muted);
-      font-size: 14px;
-    }
+    details.faq p, details.faq ul { margin: 10px 0 0; color: var(--muted); font-size: 14px; }
+    details.faq ul { padding-left: 18px; }
     footer {
       margin-top: 40px;
       text-align: center;
       color: var(--muted);
-      font-size: 13px;
+      font-size: 13.5px;
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
@@ -434,276 +338,261 @@
 <body>
   <div class="wrap">
     <header>
-      <div class="pill">Ücretsiz · Reklamsız · Aboneliksiz · Verileriniz Cihazınızda Kalır</div>
-      <p class="eyebrow">“Sadece 2 dakika bakayım” deyip iki saatinizi kaptırmaktan yoruldunuz mu?</p>
-      <h1>Dikkatinizi, gözünüzün huzurunu ve internet paketinizi geri kazanın.</h1>
+      <div class="pill">Tamamen Ücretsiz · Reklamsız · Abonelik Yok</div>
+      <h1>Telefonunuzu ve bilgisayarınızı daha huzurlu kullanın.</h1>
       <p class="sub">
-        Kısa video tuzaklarını kapatan, uygunsuz görüntüleri dışarıya tek kare göndermeden telefon içinde gizleyen ve YouTube'u reklamsız, az internetle izleten 3 sade Android uygulaması. Linux bilgisayarlar için sistem düzeyinde koruma aracı da yanında.
+        Kısa video tuzaklarını kapatan, uygunsuz görüntüleri otomatik gizleyen ve dersleri reklamsız izleten 4 sade araç. Karmaşık ayar yok, gizli ücret yok.
       </p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="#appsGrid">Ücretsiz İndir ve Başla</a>
-        <a class="btn btn-secondary" href="#senaryolar">Hangisi Bana Göre?</a>
+        <a class="btn btn-primary" href="#appsGrid">Ücretsiz İndir</a>
+        <a class="btn btn-secondary" href="#senaryolar">Hangisi Bana Lazım?</a>
       </div>
 
-      <div class="trust-strip">
-        <div class="trust-item">
-          <strong>Gözetleme ve Takip Yok</strong>
-          Seçtiğiniz <em>Güvenilir Ortağım</em> mesajlarınızı, ekranınızı veya geçmişinizi asla görmez.
+      <div class="example-row">
+        <div class="example-card">
+          <p class="quote">“2 dakika bakayım derken 2 saatim gidiyor.”</p>
+          <p class="ans">→ <strong>Nur Kalkanı</strong> kısa videoları kapatır, gece telefonunuzu dinlendirir.</p>
         </div>
-        <div class="trust-item">
-          <strong>Görseller Telefondan Çıkmaz</strong>
-          Nur Browser uygunsuz içerikleri doğrudan telefon içinde kapatır; buluta veri göndermez.
+        <div class="example-card">
+          <p class="quote">“İnternette istemediğim resimler çıkmasın.”</p>
+          <p class="ans">→ <strong>Nur Browser</strong> uygunsuz görüntüleri telefonunuzun içinde kapatır.</p>
         </div>
-        <div class="trust-item">
-          <strong>Banka &amp; e-Devlet Hep Açık</strong>
-          Nur Kalkanı 20'den fazla banka, e-Devlet, harita ve doğrulama uygulamasını asla kilitlemez.
-        </div>
-        <div class="trust-item">
-          <strong>Tek Dokunuşla Güvenli Güncelleme</strong>
-          Yeni sürüm çıktığında uygulama içinden haber verir ve güvenlik kontrolüyle günceller.
+        <div class="example-card">
+          <p class="quote">“Ders veya sohbeti reklamsız, internetsiz dinleyeyim.”</p>
+          <p class="ans">→ <strong>YtLow</strong> küçük boyutta indirir, ekran kapalıyken de çalar.</p>
         </div>
       </div>
     </header>
 
-    <!-- Interactive Audience / Need Switcher -->
+    <!-- Simple Need Switcher -->
     <section id="senaryolar">
       <div class="section-head">
-        <h2>Size Hangi Araç Lazım?</h2>
-        <p>Durumunuza en yakın başlığı seçin; sorunu gereksiz ayar kalabalığı olmadan nasıl çözdüğünü görün.</p>
+        <h2>Sizin Durumunuz Hangisi?</h2>
+        <p>Size en yakın olanı seçin, hangi uygulamayı kurmanız gerektiğini hemen görün.</p>
       </div>
-      <div class="persona-tabs" role="tablist" aria-label="Kullanım senaryoları">
-        <button class="ptab" id="tab-student" type="button" role="tab" aria-selected="true" aria-controls="personaPanel" data-persona="student">🎓 Ders &amp; Sınav</button>
-        <button class="ptab" id="tab-parent" type="button" role="tab" aria-selected="false" aria-controls="personaPanel" data-persona="parent">👨‍👩‍👧 Anne-Baba &amp; Aile</button>
-        <button class="ptab" id="tab-detox" type="button" role="tab" aria-selected="false" aria-controls="personaPanel" data-persona="detox">🧘 Gece &amp; Dürtü Kontrolü</button>
-        <button class="ptab" id="tab-podcast" type="button" role="tab" aria-selected="false" aria-controls="personaPanel" data-persona="podcast">🎧 Podcast &amp; Yolculuk</button>
-        <button class="ptab" id="tab-quota" type="button" role="tab" aria-selected="false" aria-controls="personaPanel" data-persona="quota">📶 Kota Tasarrufu</button>
+      <div class="persona-tabs" role="tablist" aria-label="Kullanım örnekleri">
+        <button class="ptab" id="tab-student" type="button" role="tab" aria-selected="true" aria-controls="personaPanel" data-persona="student">📚 Ders Çalışıyorum</button>
+        <button class="ptab" id="tab-parent" type="button" role="tab" aria-selected="false" aria-controls="personaPanel" data-persona="parent">👨‍👩‍👧 Çocuğum İçin</button>
+        <button class="ptab" id="tab-night" type="button" role="tab" aria-selected="false" aria-controls="personaPanel" data-persona="night">🌙 Gece Bırakamıyorum</button>
+        <button class="ptab" id="tab-listen" type="button" role="tab" aria-selected="false" aria-controls="personaPanel" data-persona="listen">🎧 Sohbet / Podcast</button>
+        <button class="ptab" id="tab-quota" type="button" role="tab" aria-selected="false" aria-controls="personaPanel" data-persona="quota">📶 Paketim Çabuk Bitiyor</button>
         <button class="ptab" id="tab-linux" type="button" role="tab" aria-selected="false" aria-controls="personaPanel" data-persona="linux">💻 Linux Bilgisayar</button>
       </div>
       <div class="persona-panel" id="personaPanel" role="tabpanel" aria-live="polite" aria-labelledby="tab-student"></div>
       <noscript>
-        <div class="note">JavaScript kapalı görünüyor. Doğrudan aşağıdaki kartlardan tüm uygulamaları indirebilirsiniz: ders ve odak için <strong>Nur Kalkanı + YtLow</strong>, güvenli internet ve aile için <strong>Nur Kalkanı + Nur Browser</strong>.</div>
+        <div class="note">Ders ve odak için <strong>Nur Kalkanı + YtLow</strong>, temiz internet ve aile için <strong>Nur Kalkanı + Nur Browser</strong> indirebilirsiniz.</div>
       </noscript>
     </section>
 
-    <!-- 3 Product Showcase & Direct Download Cards -->
+    <!-- Android Apps -->
     <div class="section-head">
-      <h2>3 Bağımsız Android Uygulaması</h2>
-      <p>Tek başına kurup hemen kullanabilir veya ihtiyacınıza göre birlikte çalıştırıp tam koruma alabilirsiniz.</p>
+      <h2>3 Ücretsiz Telefon Uygulaması (Android)</h2>
+      <p>Tek başına kurup kullanabilir veya birlikte çalıştırabilirsiniz.</p>
     </div>
 
     <main class="grid" id="appsGrid">
-      <!-- Nur Kalkani -->
       <article class="card card-featured" data-app="nur-kalkani">
         <div>
           <div class="card-head">
             <h2 class="app-title">🛡️ Nur Kalkanı</h2>
-            <span class="ver" id="ver-nur-kalkani">v4.0.0</span>
+            <span class="ver" id="ver-nur-kalkani">v4.1.0</span>
           </div>
-          <p class="who-tag">Öğrenciler · Anne-Babalar · Ekran Alışkanlığını Bırakmak İsteyenler</p>
-          <p class="desc">Mesajlaşmaya ve derslerinize dokunmadan Shorts, Reels ve WhatsApp Durum'u kapatan; zararlı siteleri süzen ve kendi kendinize koyduğunuz kilitleri gerçekten koruyan telefon kalkanı.</p>
+          <p class="who-tag">Telefonun genelini korur</p>
+          <p class="desc">Mesajlaşmanıza dokunmadan kısa videoları (Shorts, Reels, WhatsApp Durum) kapatır, zararlı siteleri engeller ve koyduğunuz kuralları bozmanızı zorlaştırır.</p>
           <ul class="features">
-            <li><strong>Bilgisayarsız 60 Saniyede Kurulum:</strong> Hesap silmeden, kabloya bağlamadan hemen başlar. İleri seviye tam sistem kilidi de isteğe bağlıdır.</li>
-            <li><strong>Güvenilir Ortağım (2 sn QR):</strong> Yakınınız ekranınızı görmeden yalnız gönderdiğiniz tekil izin talebini onaylar.</li>
-            <li><strong>Dürtü Anına Dayanıklı Kilit:</strong> Gece saatlerinde ayar gevşetmeyi dondurur; saat hilesine karşı dayanıklı bekleme sayacı ve 21 haneli otomatik güçlü şifre sunar.</li>
-            <li><strong>İsteğe Bağlı Aile Profili:</strong> Çocuk cihazında Veli modu açıldığında uzaktan odak kilidi, günlük süre sınırı ve cihaz bulma sesi kullanılabilir.</li>
+            <li><strong>1 Dakikada Kurulum:</strong> Bilgisayar gerekmez, hiçbir hesabınız silinmez.</li>
+            <li><strong>Banka &amp; e-Devlet Hep Açık:</strong> Banka, sağlık, harita ve mesaj uygulamalarınız kilitlenmez.</li>
+            <li><strong>Güvenilir Ortağım Desteği:</strong> Güvendiğiniz bir yakınınız telefonunuzu görmeden sadece tekil izin taleplerinize onay verir.</li>
+            <li><strong>Otomatik Kayıt:</strong> Ayar değiştirince ayrı Kaydet tuşu aramazsınız.</li>
           </ul>
         </div>
         <div class="actions">
-          <a class="btn btn-primary" id="dl-nur-kalkani" href="https://github.com/shiny-apricot/nur-apps/releases">Android İçin İndir (Evrensel APK)</a>
-          <a class="btn btn-secondary" id="rel-nur-kalkani" href="https://github.com/shiny-apricot/nur-apps/releases">Sürüm Notları &amp; Değişiklikler</a>
-          <div class="meta" id="meta-nur-kalkani">Android 7.0+ · Çok Hafif (&lt;10 MB) · Ücretsiz</div>
+          <a class="btn btn-primary" id="dl-nur-kalkani" href="https://github.com/shiny-apricot/nur-apps/releases">Android İçin İndir</a>
+          <a class="btn btn-secondary" id="rel-nur-kalkani" href="https://github.com/shiny-apricot/nur-apps/releases">Yenilikler &amp; Sürüm Notları</a>
+          <div class="meta" id="meta-nur-kalkani">Android 7.0 ve üzeri · Çok hafif · Ücretsiz</div>
         </div>
       </article>
 
-      <!-- Nur Browser -->
       <article class="card" data-app="nur-browser">
         <div>
           <div class="card-head">
             <h2 class="app-title">🌐 Nur Browser</h2>
-            <span class="ver" id="ver-nur-browser">v2.6.0</span>
+            <span class="ver" id="ver-nur-browser">v2.7.0</span>
           </div>
-          <p class="who-tag">Temiz İnternet · Aileler · Mobil Kotasını Korumak İsteyenler</p>
-          <p class="desc">Aniden çıkan uygunsuz görüntüleri ve videoları telefon içinde kapatan, reklamları engelleyen ve mobil internet tüketimini ciddi ölçüde düşüren hızlı tarayıcı.</p>
+          <p class="who-tag">Temiz ve az internet harcayan tarayıcı</p>
+          <p class="desc">Sayfalardaki uygunsuz resim ve videoları telefonunuzun içinde otomatik gizler, reklamları kapatır ve internet paketinizi korur.</p>
           <ul class="features">
-            <li><strong>Telefon İçi Görüntü Koruması:</strong> 3 katmanlı cihaz içi analizle uygunsuz kareleri kapatır; normal aile, haber ve ürün fotoğraflarına dokunmaz.</li>
-            <li><strong>4 Kademeli İnternet Tasarrufu:</strong> Resimleri küçük boyutta indirir; <em>Resimsiz Hızlı Mod</em>'da yalnız görmek istediğiniz tek resme basılı tutunca açar.</li>
-            <li><strong>Düzenli Sekmeler:</strong> Genel / Ders / İş çalışma alanları, sabitlenmiş sekmeler, aynı siteden sekmeleri katlama ve eski sekmeleri uyutup RAM açma.</li>
-            <li><strong>Güvenilir Ortağım QR Kartı:</strong> Nur Kalkanı kurmadan da yakınınızın izin taleplerini kendi telefonunuzdan yönetin; yer imlerinizi isteğe bağlı şifreli yedekleyin.</li>
+            <li><strong>Fotoğraflar Telefondan Çıkmaz:</strong> Her şey cihazınızın içinde temizlenir, dışarıya gönderilmez.</li>
+            <li><strong>Sitelere Özel Süre Sınırı:</strong> Örnek: <em>youtube.com günde 30 dk</em>, <em>x.com günde 15 dk</em>.</li>
+            <li><strong>İnternet Tasarrufu:</strong> İsterseniz resimleri hiç indirmez; sadece görmek istediğiniz resme basılı tutunca açar.</li>
+            <li><strong>Güvenilir Ortağım QR Kartı:</strong> Yakınınız izin taleplerinizi kendi telefonundan onaylayabilir.</li>
           </ul>
         </div>
         <div class="actions">
-          <a class="btn btn-primary" id="dl-nur-browser" href="https://github.com/shiny-apricot/nur-apps/releases">APK İndir (Modern Telefonlar · 64-bit)</a>
-          <a class="btn btn-secondary" id="dl32-nur-browser" href="https://github.com/shiny-apricot/nur-apps/releases">Eski Telefonlar İçin (32-bit APK)</a>
-          <div class="meta" id="meta-nur-browser">Android 7.0+ · Reklamsız ve Ücretsiz</div>
+          <a class="btn btn-primary" id="dl-nur-browser" href="https://github.com/shiny-apricot/nur-apps/releases">Android İçin İndir</a>
+          <a class="btn btn-secondary" id="dl32-nur-browser" href="https://github.com/shiny-apricot/nur-apps/releases">Çok Eski Telefonlar İçin (32-bit)</a>
+          <div class="meta" id="meta-nur-browser">Android 7.0 ve üzeri · Reklamsız · Ücretsiz</div>
         </div>
       </article>
 
-      <!-- YtLow -->
       <article class="card" data-app="ytlow">
         <div>
           <div class="card-head">
             <h2 class="app-title">🎬 YtLow</h2>
-            <span class="ver" id="ver-ytlow">v2.2.0</span>
+            <span class="ver" id="ver-ytlow">v2.2.1</span>
           </div>
-          <p class="who-tag">Ders İzleyen Öğrenciler · Podcast &amp; Sohbet Dinleyicileri · Yolcular</p>
-          <p class="desc">YouTube derslerini reklamsız ve küçük boyutta indirip internetsiz izlemenizi; sohbet ve podcast yayınlarını ise ekran kapalıyken cebinizde dinlemenizi sağlayan sade oynatıcı.</p>
+          <p class="who-tag">Reklamsız ve internetsiz YouTube oynatıcı</p>
+          <p class="desc">Ders videolarını küçük boyutta indirip internetsiz izlemenizi, sohbet ve podcast yayınlarını ekran kapalıyken dinlemenizi sağlar.</p>
           <ul class="features">
-            <li><strong>Reklam ve Öneri Tuzağı Yok:</strong> Dersin ortasında reklam girmez, yan tarafta dikkat dağıtan Shorts veya öneri videosu çıkmaz.</li>
-            <li><strong>İndirmeden Önce Sesli Önizle:</strong> Doğru video mu diye çok az internetle kontrol edin; sonra ister küçük boyutta video, ister sadece ses indirin.</li>
-            <li><strong>Beklemeden Hızlı İndirme:</strong> Doğrudan donanım birleştirme sayesinde indirmeler ağır bekleme olmadan saniyeler içinde başlar.</li>
-            <li><strong>Ekran Kapalı Dinleme:</strong> Sohbet, seminer ve podcast yayınlarını arka planda dinleyin; kaldığınız saniyeden devam edin, izlenenleri tek dokunuşla silin.</li>
+            <li><strong>Reklam ve Öneri Yok:</strong> Dersin ortasında reklam çıkmaz, yan tarafta dikkat dağıtan video görünmez.</li>
+            <li><strong>Çok Az Yer Kaplar:</strong> Küçük boyutta video veya sadece ses olarak indirebilirsiniz.</li>
+            <li><strong>Ekran Kapalı Dinleme:</strong> Telefonu cebinize koyun, kaldığınız saniyeden devam edin.</li>
+            <li><strong>Tek Dokunuşla Temizlik:</strong> İzlediğiniz dersleri hemen silip hafıza açın.</li>
           </ul>
         </div>
         <div class="actions">
-          <a class="btn btn-primary" id="dl-ytlow" href="https://github.com/shiny-apricot/nur-apps/releases">APK İndir (Modern Telefonlar · 64-bit)</a>
-          <a class="btn btn-secondary" id="dl32-ytlow" href="https://github.com/shiny-apricot/nur-apps/releases">Eski Telefonlar İçin (32-bit APK)</a>
-          <div class="meta" id="meta-ytlow">Android 7.0+ · Reklamsız ve Çevrimdışı</div>
+          <a class="btn btn-primary" id="dl-ytlow" href="https://github.com/shiny-apricot/nur-apps/releases">Android İçin İndir</a>
+          <a class="btn btn-secondary" id="dl32-ytlow" href="https://github.com/shiny-apricot/nur-apps/releases">Çok Eski Telefonlar İçin (32-bit)</a>
+          <div class="meta" id="meta-ytlow">Android 7.0 ve üzeri · Reklamsız · Çevrimdışı</div>
         </div>
       </article>
     </main>
 
-    <!-- Linux companion -->
-    <div class="linux-banner" aria-label="Nur Kalkan Linux">
-      <div>
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:4px;">
-          <h3>🐧 Nur Kalkan (Linux)</h3>
-          <span class="ver">v0.4.0</span>
-        </div>
-        <p>Linux Mint, Ubuntu ve Debian için işletim sistemi düzeyinde DNS &amp; güvenlik duvarı (<code>nftables</code>) kilidi, Firefox politikası, kaçak tarayıcı koruması (Flatpak / AppImage / taşınabilir tarayıcılar), otomatik geri açılan güvenli deneme modu ve <strong>Güvenilir Ortağım</strong> onay komutu.</p>
+    <!-- Full Linux Download & Simple Guide Section -->
+    <section class="linux-card" id="linuxSection" aria-label="Nur Kalkan Linux İndirme ve Kurulum">
+      <div class="card-head" style="flex-wrap:wrap;">
+        <h2 class="app-title">🐧 Nur Kalkan (Linux Bilgisayar)</h2>
+        <span class="ver" id="ver-nur-kalkan-linux">v0.4.0</span>
       </div>
-      <div>
-        <a class="btn btn-secondary" href="https://github.com/shiny-apricot/nur-apps/releases">Sürümleri İncele</a>
-      </div>
-    </div>
+      <p class="who-tag">Ubuntu, Linux Mint ve Debian bilgisayarlar için</p>
+      <p class="desc">
+        Bilgisayarda zararlı siteleri kapatır, yeni tarayıcı kurarak kuralı atlatmayı engeller ve gece belirlediğiniz saatte bilgisayarı dinlendirir. <strong>Önce 5 dakikalık güvenli deneme</strong> yapabilirsiniz; süre dolunca her şey kendiliğinden açılır.
+      </p>
 
-    <!-- How Trusted Person works -->
+      <div class="linux-grid">
+        <div>
+          <h3 style="margin:0 0 8px;font-size:16px;color:#6ee7b7;">1. İndir ve Kur</h3>
+          <div class="actions">
+            <a class="btn btn-primary" id="dl-deb-linux" href="https://github.com/shiny-apricot/nur-apps/releases">Ubuntu / Mint İçin İndir (.deb)</a>
+            <a class="btn btn-secondary" id="dl-tar-linux" href="https://github.com/shiny-apricot/nur-apps/releases">Kaynak Dosya (.tar.gz) &amp; Tüm Sürümler</a>
+          </div>
+          <p class="meta" id="meta-nur-kalkan-linux">İndirdiğiniz <code>.deb</code> dosyasına çift tıklayıp <strong>Kur</strong> demeniz yeterli.</p>
+        </div>
+
+        <div>
+          <h3 style="margin:0 0 8px;font-size:16px;color:#6ee7b7;">2. Basitçe Kullan (Kopyala &amp; Yapıştır)</h3>
+          <p style="margin:0;font-size:13.5px;color:#cbd5e1;"><strong>5 dk güvenli deneme</strong> (korkmadan deneyin, sonra otomatik açılır):</p>
+          <div class="cmd-box">
+            <code id="cmd-linux-test">sudo nur-kalkan apply --test</code>
+            <button class="copy-btn" type="button" data-copy="cmd-linux-test">Kopyala</button>
+          </div>
+          <p style="margin:8px 0 0;font-size:13.5px;color:#cbd5e1;"><strong>Beğenirseniz kalıcı yapın:</strong></p>
+          <div class="cmd-box">
+            <code id="cmd-linux-seal">sudo nur-kalkan seal</code>
+            <button class="copy-btn" type="button" data-copy="cmd-linux-seal">Kopyala</button>
+          </div>
+          <p style="margin:8px 0 0;font-size:13.5px;color:#cbd5e1;"><strong>Her şeyi eski hâline döndür / kilit aç:</strong></p>
+          <div class="cmd-box">
+            <code id="cmd-linux-unlock">sudo nur-kalkan unlock</code>
+            <button class="copy-btn" type="button" data-copy="cmd-linux-unlock">Kopyala</button>
+          </div>
+        </div>
+      </div>
+
+      <details class="faq" style="margin-top:14px;margin-bottom:0;">
+        <summary>Linux için diğer faydalı komutlar ve görsel ekran</summary>
+        <ul>
+          <li><strong>Görsel pencereyi aç:</strong> <code>nur-kalkan-gui</code></li>
+          <li><strong>Terminalden kurulum (dosyayı indirdikten sonra):</strong> <code>sudo apt install ./nur-kalkan_*.deb</code></li>
+          <li><strong>Güvenilir Ortağım'dan izin iste:</strong> <code>nur-kalkan request-approval --help</code></li>
+          <li><strong>İstemezseniz kaldırma:</strong> <code>sudo apt remove nur-kalkan</code> (önce kilitleri kendisi açar).</li>
+        </ul>
+      </details>
+    </section>
+
+    <!-- How Trusted Partner Works (Plain Words) -->
     <section>
       <div class="section-head">
-        <h2>Güvenilir Ortağım ile 2 Saniyede Destek Kurun</h2>
-        <p>Kendi koyduğunuz şifreyi zorlandığınız anda yine siz bilirsiniz. Güvendiğiniz bir yakınınızla mahremiyetinizi bozmadan gerçek irade desteği kurun:</p>
+        <h2>Güvenilir Ortağım Nasıl Çalışır?</h2>
+        <p>Kendi koyduğunuz şifreyi zorlandığınız anda yine siz bilirsiniz. Güvendiğiniz bir yakınınızla 2 saniyede destek kurun:</p>
       </div>
       <div class="flow-grid">
         <div class="flow-card">
-          <span class="flow-step">Adım 1</span>
-          <h3>Yakınınız QR Kartını Açar</h3>
-          <p>Eşiniz, anne-babanız, kardeşiniz veya arkadaşınız kendi telefonunda <strong>Nur Browser</strong> (veya Nur Kalkanı) içinden <em>QR Kartım</em> ekranını açar.</p>
+          <span class="flow-step">1. Adım</span>
+          <h3>Yakınınız karekod açar</h3>
+          <p>Eşiniz, anne-babanız veya arkadaşınız kendi telefonunda <strong>Nur Browser</strong> (veya Nur Kalkanı) içinden karekodunu gösterir.</p>
         </div>
         <div class="flow-card">
-          <span class="flow-step">Adım 2</span>
-          <h3>Siz 2 Saniyede Okutursunuz</h3>
-          <p><strong>Nur Kalkanı</strong> üzerinden kodu okuttuğunuzda güvenli bağ kurulur. Telefon sıfırlansa bile korunan yapı kuralları bozulmaz.</p>
+          <span class="flow-step">2. Adım</span>
+          <h3>Siz kamerayla okutursunuz</h3>
+          <p><strong>Nur Kalkanı</strong> ile okuttuğunuzda güvenli bağ kurulur. Karmaşık ayar yapmanıza gerek kalmaz.</p>
         </div>
         <div class="flow-card">
-          <span class="flow-step">Adım 3</span>
-          <h3>Sadece Tekil İzin, Sıfır İzleme</h3>
-          <p>Güvenilir Ortağım mesajlarınızı veya gezdiğiniz siteleri <strong>asla görmez</strong>. Yalnız sizin gönderdiğiniz tekil talebi (ör. <em>"15 dk YouTube"</em>) onaylar veya reddeder.</p>
+          <span class="flow-step">3. Adım</span>
+          <h3>Sadece izin sorar, izlemez</h3>
+          <p>Yakınınız mesajlarınızı veya gezdiğiniz siteleri <strong>asla görmez</strong>. Yalnız sizin gönderdiğiniz tekil talebi (ör. <em>“15 dk YouTube”</em>) onaylar.</p>
         </div>
-      </div>
-      <div class="note">
-        <strong>Bildirimler Hakkında:</strong> Onay talepleri 15 dakika geçerlidir. <strong>Nur Kalkanı</strong>, <strong>Nur Browser</strong> ve <strong>Nur Kalkan (Linux)</strong> çoklu-cihaz bildirim altyapısını destekler: hesap sahibinin tüm cihazları 15 dk arka plan kontrolü ve uygulama açılışında uyarılır; Supabase Edge Function + <code>ntfy</code>/FCM bağlandığında anlık push tüm cihazlara ulaşır.
       </div>
     </section>
 
-    <!-- Quick Comparison -->
-    <section>
-      <div class="section-head">
-        <h2>Tek Bakışta Farkları</h2>
-        <p>Hangi uygulama neyi yapar, neyi asla yapmaz?</p>
-      </div>
-      <div class="compare-wrap">
-        <table class="compare">
-          <thead>
-            <tr>
-              <th>Özellik</th>
-              <th>Nur Kalkanı</th>
-              <th>Nur Browser</th>
-              <th>YtLow</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Shorts / Reels / Durum engeli</td>
-              <td>Evet (tüm telefon)</td>
-              <td>WhatsApp Web Durum</td>
-              <td>Yok (hiç öneri akışı yok)</td>
-            </tr>
-            <tr>
-              <td>Cihaz içi uygunsuz görüntü koruması</td>
-              <td>DNS ile zararlı site filtresi</td>
-              <td>Evet (3 modelli yerel analiz)</td>
-              <td>Yalnız seçtiğiniz videolar</td>
-            </tr>
-            <tr>
-              <td>İnternet paketi tasarrufu</td>
-              <td>Hafif (&lt;10 MB)</td>
-              <td>4 kademe + Resimsiz Mod</td>
-              <td>144p/240p/360p &amp; Sadece Ses</td>
-            </tr>
-            <tr>
-              <td>Güvenilir Ortağım onay rolü</td>
-              <td>Talep gönderir &amp; onaylar</td>
-              <td>QR kartı &amp; onay ekranı</td>
-              <td>Gerekmez</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <!-- Installation & Update -->
+    <!-- Simple Phone Install Guide -->
     <section class="info-box">
-      <h2>Nasıl Kurulur ve Güncellenir?</h2>
+      <h2>Telefona Nasıl Kurulur? (İlk Kez Kuranlar İçin)</h2>
       <ol class="steps">
-        <li>Yukarıdan istediğiniz uygulamanın <strong>APK İndir</strong> butonuna dokunun. Son 6–7 yılda çıkan telefonların neredeyse tamamı <strong>64-bit</strong> sürümü kullanır.</li>
-        <li>İnen dosyaya dokunun; telefon ilk kez sorarsa <strong>"Bu kaynaktan yüklemeye izin ver"</strong> ayarını açıp <strong>Yükle</strong> deyin.</li>
-        <li><strong>Uygulama İçi Güncelleme:</strong> Yeni sürüm yayınlandığında uygulama içinden bildirim görürsünüz; Ayarlar → <strong>Güncelleme Kontrol Et</strong> ile güvenlik özeti doğrulanmış yeni sürümü tek dokunuşla kurabilirsiniz.</li>
+        <li>Yukarıdan istediğiniz uygulamanın <strong>Android İçin İndir</strong> butonuna dokunun.</li>
+        <li>İnen dosyaya dokunun. Telefon sorarsa <strong>“Bu kaynaktan yüklemeye izin ver”</strong> seçeneğini açıp <strong>Yükle</strong> deyin.</li>
+        <li>Uygulamayı açın ve ekrandaki 1 dakikalık rehberi takip edin. Yeni sürüm çıktığında uygulama içinden kendisi haber verir.</li>
       </ol>
       <div class="note">
-        <strong>Şeffaf Dağıtım:</strong> Tüm APK dosyaları herkese açık GitHub sürüm sayfasında güvenlik özetleriyle (<code>.sha256</code>) paylaşılır. Gizli ücret, reklam veya veri satışı yoktur.
+        <strong>Neden ücretsiz ve reklamsız?</strong> Çünkü amaç veri toplamak veya abonelik satmak değil, ailelerin ve bireylerin telefonlarını daha huzurlu kullanmasına yardımcı olmaktır.
       </div>
     </section>
 
-    <!-- Objection-Handling FAQ -->
+    <!-- Plain FAQ -->
     <section>
       <div class="section-head">
-        <h2>Sık Sorulan Sorular</h2>
-        <p>Kurmadan önce aklınıza takılan her şeyin net ve dürüst cevabı.</p>
+        <h2>Merak Edilenler</h2>
+        <p>En çok sorulan soruların kısa ve net cevapları.</p>
       </div>
 
       <details class="faq">
-        <summary>Güvenilir Ortağım telefonumu, mesajlarımı veya gezdiğim siteleri görebilir mi?</summary>
-        <p><strong>Hayır.</strong> Öz-denetim (kendi kendine koruma) modunda ekran görüntüsü alma, mesaj okuma, site geçmişi izleme veya konum paylaşımı kesinlikle yoktur. Yalnız gönderdiğiniz tekil izin talebi görünür. Konum ve uzaktan süre ayarı yalnızca ebeveynin açık rızayla kurduğu ayrı <em>Aile / Veli</em> profilinde ve telefon izni verilirse çalışır.</p>
+        <summary>Güvenilir Ortağım mesajlarımı veya gezdiğim siteleri görebilir mi?</summary>
+        <p><strong>Hayır.</strong> Normal (kendi kendine koruma) modunda mesajlarınız, fotoğraflarınız, gezdiğiniz siteler veya konumunuz kimseyle paylaşılmaz. Yakınınız sadece sizin gönderdiğiniz izin talebini görür.</p>
       </details>
 
       <details class="faq">
-        <summary>Onay talebi gönderdiğimde karşı hesabın tüm cihazlarına bildirim gider mi?</summary>
-        <p><strong>Evet, çoklu-cihaz bildirim altyapısı eklendi (YtLow hariç).</strong> Onay veya Veli hesabına bağlı tüm <strong>Nur Kalkanı</strong>, <strong>Nur Browser</strong> ve <strong>Nur Kalkan (Linux)</strong> cihazları 15 dakikalık arka plan kontrolü ve uygulama açılışında yerel bildirim alır; sunucu tarafında <code>nur-notify-approval</code> Edge Function ve <code>ntfy</code>/FCM bağlantısı açıldığında bildirimler tüm cihazlara anlık düşer.</p>
+        <summary>Banka uygulamalarım, e-Devlet veya WhatsApp mesajlarım kilitlenir mi?</summary>
+        <p><strong>Hayır.</strong> Banka, e-Devlet, e-Nabız, harita, telefon ve mesaj uygulamalarınız varsayılan olarak açık kalır. İsterseniz WhatsApp'ın sadece <em>Durumlar</em> kısmını kapatırsınız; sohbetleriniz normal çalışır.</p>
       </details>
 
       <details class="faq">
-        <summary>Nur Kalkanı'nı kurmak için bilgisayar veya teknik bilgi şart mı?</summary>
-        <p><strong>Hayır.</strong> 60 saniyelik hızlı kurulumla bilgisayara bağlamadan ve hiçbir hesabı silmeden hemen kullanabilirsiniz. Daha güçlü sistem kilidi isteyen kullanıcılar için bilgisayar veya QR ile kurulum seçeneği ayrıca bulunur.</p>
+        <summary>Kurmak için bilgisayar veya teknik bilgi lazım mı?</summary>
+        <p><strong>Hayır.</strong> Telefonunuzda 1 dakikada bilgisayarsız kurup kullanabilirsiniz. Bilgisayar veya yeni/sıfırlanmış telefonla kurulum ise sadece ileri seviye koruma isteyenler için isteğe bağlıdır.</p>
       </details>
 
       <details class="faq">
-        <summary>Banka uygulamalarım, e-Devlet veya haritalar kilitlenir mi?</summary>
-        <p><strong>Hayır.</strong> Nur Kalkanı cihazınızdaki 20'den fazla banka uygulamasını, e-Devlet, e-Nabız, harita ve şifre doğrulama uygulamalarını otomatik tanır; odak ve gece saatlerinde bile açık bırakır.</p>
+        <summary>Nur Browser fotoğraflarımı internette bir yere gönderiyor mu?</summary>
+        <p><strong>Hayır.</strong> Uygunsuz görüntüleri bulma ve kapatma işlemi tamamen telefonunuzun içinde yapılır; tek bir kare bile dışarı çıkmaz.</p>
       </details>
 
       <details class="faq">
-        <summary>Nur Browser sayfaları temizlerken fotoğraflarımı bir sunucuya gönderiyor mu?</summary>
-        <p><strong>Hayır.</strong> Tüm görüntü ve video analizi doğrudan telefonunuzda çalışır; tek bir kare bile dışarı çıkmaz. Normal aile, haber ve ürün fotoğraflarına dokunmaz. İsterseniz <em>Resimsiz Hızlı Mod</em> ile hiç fotoğraf indirmeyip yalnız görmek istediğiniz resme basılı tutarak açabilirsiniz.</p>
+        <summary>İndirirken “64-bit / 32-bit” hangisini seçeceğim?</summary>
+        <p>Ana <strong>Android İçin İndir</strong> butonuna basın. Son 6–7 yılda alınmış neredeyse tüm telefonlar bununla çalışır. Sadece çok eski bir telefonda kurulmazsa altındaki <em>32-bit</em> butonunu deneyin.</p>
       </details>
 
       <details class="faq">
-        <summary>YtLow internet çekmeyen yerlerde çalışır mı, hafızayı doldurur mu?</summary>
-        <p><strong>Evet, internetsiz çalışır ve çok az yer kaplar.</strong> Wi-Fi varken dersleri küçük boyutta (144p/240p/360p) veya sohbet/podcast yayınlarını <em>Sadece Ses</em> olarak indirin; izlediklerinizi tek dokunuşla silip yer açın.</p>
+        <summary>Teknik Bilgiler (İleri Kullanıcılar İçin)</summary>
+        <ul>
+          <li>Tüm dosyalar herkese açık GitHub sürüm sayfasında <code>SHA-256</code> doğrulama özetleriyle paylaşılır.</li>
+          <li>Onay talepleri 15 dakika geçerlidir; <strong>Nur Kalkanı</strong>, <strong>Nur Browser</strong> ve <strong>Nur Kalkan (Linux)</strong> çoklu-cihaz bildirim altyapısını destekler.</li>
+          <li>Linux sürümü sabit DNS, güvenlik duvarı (<code>nftables</code>), Firefox kurumsal politikası ve kaçak tarayıcı korumasını (Flatpak / AppImage / taşınabilir tarayıcı) kullanır.</li>
+          <li><a href="./releases.json">Sürüm Akışı (JSON)</a> · <a href="https://github.com/shiny-apricot/nur-apps/releases">Tüm GitHub Sürümleri</a></li>
+        </ul>
       </details>
     </section>
 
     <footer>
       <a href="./privacy.html">Gizlilik Politikası</a>
-      <a href="./releases.json">Sürüm Akışı (JSON)</a>
       <a href="https://github.com/shiny-apricot/nur-apps/releases">Tüm Sürümler (GitHub)</a>
     </footer>
   </div>
@@ -711,70 +600,64 @@
   <script>
     const PERSONAS = {
       student: {
-        painTitle: "Yaşanan Sorun",
-        pain: "Konu anlatımı izlemek için telefonu açıyorsunuz; bir anda Shorts, Reels ve öneri videoları iki saatinizi yutuyor. Dersin ortasında giren reklamlar odağınızı dağıtıyor, uzun seriler internet paketinizi bitiriyor.",
-        solTitle: "Nasıl Çözer?",
+        painTitle: "Sizin Yaşadığınız Durum",
+        pain: "Ders videosu açıyorsunuz ama Shorts, Reels ve öneri videoları iki saatinizi alıyor. Dersin ortasında reklam çıkıyor, internet paketiniz hemen bitiyor.",
+        solTitle: "Çözüm Çok Basit",
         steps: [
-          "<strong>Nur Kalkanı:</strong> Mesajlaşma ve ders uygulamalarını kapatmadan yalnız Shorts, Reels ve WhatsApp Durum'u kapatır; tek dokunuşla 30/60 dk odak başlatır.",
-          "<strong>YtLow:</strong> Ders oynatma listelerini küçük boyutta (240p/360p) indirir; reklamsız, Shorts'suz ve internetsiz izleyip kaldığınız saniyeden devam edersiniz.",
-          "<strong>Önemli uygulamalar açık:</strong> Banka, e-Devlet, harita ve eğitim uygulamaları asla kilitlenmez."
+          "<strong>Nur Kalkanı:</strong> Mesajlara dokunmadan sadece Shorts ve Reels'i kapatır; tek tuşla 30/60 dk odak açar.",
+          "<strong>YtLow:</strong> Dersleri küçük boyutta indirip reklamsız ve internetsiz izletir."
         ],
-        rec: "Önerilen İkili: 🛡️ Nur Kalkanı + 🎬 YtLow"
+        rec: "Önerilen: 🛡️ Nur Kalkanı + 🎬 YtLow"
       },
       parent: {
-        painTitle: "Yaşanan Sorun",
-        pain: "Çocuğunuzun telefonunda aniden çıkan uygunsuz görüntüler, zararlı reklamlar ve gece ekran başında kalma endişe veriyor; takip uygulamaları ise ücretli olup mahremiyeti zedeliyor.",
-        solTitle: "Nasıl Çözer?",
+        painTitle: "Sizin Yaşadığınız Durum",
+        pain: "Çocuğunuzun telefonunda aniden çıkan uygunsuz görüntüler ve gece ekran başında kalması sizi endişelendiriyor.",
+        solTitle: "Çözüm Çok Basit",
         steps: [
-          "<strong>Nur Kalkanı (Aile / Veli Profili):</strong> Zararlı siteleri telefon genelinde filtreler, uyku saatlerinde oyun ve sosyal medyayı dinlendirir; isterseniz uzaktan günlük limit ve odak kilidi uygular.",
-          "<strong>Nur Browser:</strong> Arama ve haber sitelerindeki uygunsuz görüntüleri doğrudan telefon içinde kapatır; güvenli aramayı açık tutar.",
-          "<strong>Veli Onayı:</strong> Çocuk ekstra süre istediğinde kendi telefonunuzdan tek dokunuşla izin verip reddedebilirsiniz."
+          "<strong>Nur Kalkanı:</strong> Zararlı siteleri kapatır, uyku saatinde oyun ve sosyal medyayı dinlendirir; isterseniz uzaktan süre sınırı koyabilirsiniz.",
+          "<strong>Nur Browser:</strong> Uygunsuz görüntüleri telefonun içinde otomatik gizler; site başına günlük dakika sınırı koyabilirsiniz."
         ],
-        rec: "Önerilen İkili: 🛡️ Nur Kalkanı + 🌐 Nur Browser"
+        rec: "Önerilen: 🛡️ Nur Kalkanı + 🌐 Nur Browser"
       },
-      detox: {
-        painTitle: "Yaşanan Sorun",
-        pain: "Gece yatmadan önce veya canınız sıkıldığında telefon elinizden düşmüyor. Kendi koyduğunuz şifreyi zorlandığınız anda yine kendiniz açıp kapatıyorsunuz.",
-        solTitle: "Nasıl Çözer?",
+      night: {
+        painTitle: "Sizin Yaşadığınız Durum",
+        pain: "Yatmadan önce telefonu elinizden bırakamıyorsunuz. Kendi koyduğunuz şifreyi canınız sıkılınca yine kendiniz açıyorsunuz.",
+        solTitle: "Çözüm Çok Basit",
         steps: [
-          "<strong>Güvenilir Ortağım (2 sn QR):</strong> Güvendiğiniz bir yakınınızı QR okutarak bağlayın. Ekranınızı ASLA görmez; yalnız gönderdiğiniz tekil izin talebine karar verir.",
-          "<strong>Gece Kilidi &amp; Bekleme Sayacı:</strong> Gece saatlerinde ayar gevşetmeyi dondurur; telefon saatini ileri alarak atlatılamayan bekleme sayacı anlık dürtüyü kırar.",
-          "<strong>Güçlü Şifre &amp; Zaman Kasası:</strong> 21 haneli otomatik güçlü şifreyle kendiliğinden açma boşluğunu kapatır."
+          "<strong>Güvenilir Ortağım:</strong> Bir yakınınız mesajlarınızı görmeden sadece “15 dk izin” talebinize onay verir.",
+          "<strong>Bekleme Sayacı:</strong> Kuralı hemen kapatmak yerine sizi bir süre bekletir, anlık dürtü geçer."
         ],
-        rec: "Önerilen: 🛡️ Nur Kalkanı (Yakınınız için 🌐 Nur Browser)"
+        rec: "Önerilen: 🛡️ Nur Kalkanı"
       },
-      podcast: {
-        painTitle: "Yaşanan Sorun",
-        pain: "Yürüyüşte, arabada veya ev işi yaparken sohbet, podcast ya da seminer dinlemek istiyorsunuz; ekranı kapatınca ses kesiliyor, video açık kalınca hem pil hem kota eriyor.",
-        solTitle: "Nasıl Çözer?",
+      listen: {
+        painTitle: "Sizin Yaşadığınız Durum",
+        pain: "Yürürken veya çalışırken sohbet, seminer, podcast dinlemek istiyorsunuz; ekran kapanınca ses kesiliyor, video açık kalınca şarj ve paket bitiyor.",
+        solTitle: "Çözüm Çok Basit",
         steps: [
-          "<strong>Sadece Ses İndirme:</strong> Görüntü yerine yalnız sesi indirir; uzun bir sohbet veya podcast sadece birkaç MB yer kaplar.",
-          "<strong>Ekran Kapalı Arka Planda Çalma:</strong> Ekranı kapatıp telefonu cebinize koyun; kaldığınız saniyeden reklamsız devam edin.",
-          "<strong>Metroda ve Yolda Kesilmez:</strong> İnternet çekmeyen yerde bile dinleme akışı bozulmaz."
+          "<strong>Sadece Ses İndirme:</strong> Uzun bir sohbet sadece birkaç MB yer kaplar.",
+          "<strong>Ekran Kapalı Dinleme:</strong> Telefonu cebinize koyun, metroda bile reklamsız ve internetsiz dinleyin."
         ],
         rec: "Önerilen: 🎬 YtLow"
       },
       quota: {
-        painTitle: "Yaşanan Sorun",
-        pain: "Haber sitelerindeki büyük fotoğraflar, otomatik oynayan reklamlar ve yüksek kaliteli videolar mobil internet paketinizi ay ortasında bitiriyor.",
-        solTitle: "Nasıl Çözer?",
+        painTitle: "Sizin Yaşadığınız Durum",
+        pain: "Büyük fotoğraflar, otomatik reklamlar ve yüksek kaliteli videolar internet paketinizi ay ortasında bitiriyor.",
+        solTitle: "Çözüm Çok Basit",
         steps: [
-          "<strong>Nur Browser (4 Kademeli Tasarruf):</strong> Fotoğrafları küçük boyutta indirir; <em>Resimsiz Hızlı Mod</em>'da yalnız görmek istediğiniz tek resme basılı tutunca açar.",
-          "<strong>Şeffaf Veri Grafiği:</strong> Hangi sitenin kaç MB harcadığını ve ne kadar veri koruduğunuzu günlük ve 7 günlük grafikle takip edin.",
-          "<strong>YtLow Sesli Önizleme:</strong> Videoları indirmeden önce çok az internetle kontrol edin, yalnız istediklerinizi küçük boyutta saklayın."
+          "<strong>Nur Browser:</strong> İsterseniz resimleri hiç indirmez; sadece bakmak istediğiniz tek resme basılı tutunca açar.",
+          "<strong>YtLow:</strong> Videoları indirmeden önce çok az veriyle kontrol edin, küçük boyutta saklayın."
         ],
-        rec: "Önerilen İkili: 🌐 Nur Browser + 🎬 YtLow"
+        rec: "Önerilen: 🌐 Nur Browser + 🎬 YtLow"
       },
       linux: {
-        painTitle: "Yaşanan Sorun",
-        pain: "Bilgisayarda tarayıcı eklentileri kolayca kapatılabiliyor, yeni tarayıcı veya VPN kurarak sınırlar aşılabiliyor.",
-        solTitle: "Nasıl Çözer?",
+        painTitle: "Sizin Yaşadığınız Durum",
+        pain: "Bilgisayarda tarayıcı eklentileri hemen kapatılabiliyor; yeni tarayıcı kurarak kurallar aşılabiliyor.",
+        solTitle: "Çözüm Çok Basit",
         steps: [
-          "<strong>Çekirdek Düzeyinde DNS &amp; Güvenlik Duvarı:</strong> Sabit aile DNS'i ve <code>nftables</code> kurallarıyla kaçamak yollarını kapatır.",
-          "<strong>Kaçak Tarayıcı Koruması:</strong> Flatpak, AppImage ve taşınabilir tarayıcıları geliştirme araçlarına (ör. VS Code) dokunmadan engeller.",
-          "<strong>Güvenli Deneme Modu &amp; Onay CLI:</strong> <code>--test</code> modu süre dolunca kilidi otomatik açar; beğenirseniz mühürlersiniz. Güvenilir Ortağım onay talebi doğrudan terminalden gönderilir."
+          "<strong>Tek Dosyayla Kurulum (.deb):</strong> İndirip çift tıklayarak Ubuntu veya Linux Mint'e kurun.",
+          "<strong>5 dk Güvenli Deneme:</strong> Beğenmezseniz 5 dakika sonra her şey kendiliğinden eski hâline döner."
         ],
-        rec: "Önerilen: 🐧 Nur Kalkan (Linux v0.4.0)"
+        rec: "Önerilen: 🐧 Nur Kalkan (Linux)"
       }
     };
 
@@ -818,6 +701,21 @@
     });
     renderPersona('student', false);
 
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const el = document.getElementById(btn.dataset.copy);
+        if (!el) return;
+        const orig = btn.textContent;
+        try {
+          await navigator.clipboard.writeText(el.textContent.trim());
+          btn.textContent = 'Kopyalandı ✓';
+        } catch (_) {
+          btn.textContent = 'Elle seçin';
+        }
+        setTimeout(() => { btn.textContent = orig; }, 1800);
+      });
+    });
+
     (async function hydrateReleases() {
       try {
         const res = await fetch('./releases.json', { cache: 'no-cache' });
@@ -834,13 +732,22 @@
           const relEl = document.getElementById('rel-' + key);
           if (relEl && info.release_url) relEl.href = info.release_url;
           const metaEl = document.getElementById('meta-' + key);
-          if (metaEl && info.published_at) {
+          if (metaEl && info.published_at && info.primary_apk_url) {
             const d = info.published_at.slice(0, 10);
             const sizeTxt = info.primary_size_mb ? ' · ' + info.primary_size_mb + ' MB' : '';
-            const shaHtml = info.primary_apk_url
-              ? ' · <a href="' + info.primary_apk_url + '.sha256">SHA-256</a>'
-              : '';
-            metaEl.innerHTML = 'Güncel: ' + d + sizeTxt + ' · Orijinal doğrulamalı' + shaHtml;
+            metaEl.innerHTML = 'Güncel: ' + d + sizeTxt + ' · <a href="' + info.primary_apk_url + '.sha256">Güvenlik Özeti</a>';
+          }
+        }
+        const lx = apps['nur-kalkan-linux'];
+        if (lx) {
+          const debBtn = document.getElementById('dl-deb-linux');
+          if (debBtn && lx.deb_url) debBtn.href = lx.deb_url;
+          const tarBtn = document.getElementById('dl-tar-linux');
+          if (tarBtn && lx.tar_url) tarBtn.href = lx.tar_url;
+          const lxMeta = document.getElementById('meta-nur-kalkan-linux');
+          if (lxMeta && lx.deb_url) {
+            const sz = lx.deb_size_kb ? ' (' + lx.deb_size_kb + ' KB)' : '';
+            lxMeta.innerHTML = 'İndirdiğiniz <code>.deb</code> dosyasına çift tıklayıp <strong>Kur</strong> demeniz yeterli' + sz + ' · <a href="' + lx.deb_url + '.sha256">Güvenlik Özeti</a>';
           }
         }
       } catch (_) {}
