@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:54:07Z",
+  "generated_at": "2026-12-22T22:01:03Z",
   "repo": "shiny-apricot/nur-apps",
   "apps": {
     "nur-kalkani": {
@@ -29,13 +29,13 @@
       "arm32_apk_url": "https://github.com/shiny-apricot/nur-apps/releases/download/ytlow-v2.2.2/YtLow-v2.2.2-armeabi-v7a.apk"
     },
     "nur-kalkan-linux": {
-      "version": "0.5.0",
-      "tag": "nur-kalkan-linux-v0.5.0",
-      "release_url": "https://github.com/shiny-apricot/nur-apps/releases/tag/nur-kalkan-linux-v0.5.0",
-      "published_at": "2026-12-22T21:49:30Z",
-      "deb_url": "https://github.com/shiny-apricot/nur-apps/releases/download/nur-kalkan-linux-v0.5.0/nur-kalkan_0.5.0_all.deb",
-      "deb_size_kb": 34,
-      "tar_url": "https://github.com/shiny-apricot/nur-apps/releases/download/nur-kalkan-linux-v0.5.0/nur-kalkan-linux-v0.5.0.tar.gz"
+      "version": "0.6.0",
+      "tag": "nur-kalkan-linux-v0.6.0",
+      "release_url": "https://github.com/shiny-apricot/nur-apps/releases/tag/nur-kalkan-linux-v0.6.0",
+      "published_at": "2026-12-22T22:00:58Z",
+      "deb_url": "https://github.com/shiny-apricot/nur-apps/releases/download/nur-kalkan-linux-v0.6.0/nur-kalkan_0.6.0_all.deb",
+      "deb_size_kb": 40,
+      "tar_url": "https://github.com/shiny-apricot/nur-apps/releases/download/nur-kalkan-linux-v0.6.0/nur-kalkan-linux-v0.6.0.tar.gz"
     }
   }
 }
