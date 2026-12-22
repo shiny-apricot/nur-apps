@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b1116" />
   <title>Gizlilik Politikası / Privacy Policy — Nur Ekosistemi</title>
   <style>
     body {
@@ -12,7 +13,7 @@
       color: #f1f5f9;
       line-height: 1.65;
     }
-    .wrap { max-width: 820px; margin: 0 auto; padding: 32px 20px 64px; }
+    .wrap { max-width: 840px; margin: 0 auto; padding: 32px 20px 64px; }
     a { color: #38bdf8; }
     h1, h2 { color: #6ee7b7; }
     .card {
@@ -23,7 +24,7 @@
       margin-bottom: 18px;
     }
     ul { padding-left: 20px; }
-    li { margin-bottom: 6px; }
+    li { margin-bottom: 7px; }
     .back { display: inline-block; margin-bottom: 16px; text-decoration: none; font-weight: 600; }
   </style>
 </head>
@@ -31,15 +32,19 @@
   <div class="wrap">
     <a class="back" href="./index.html">← Nur Ekosistemi İndirme Merkezine Dön</a>
     <h1>Gizlilik Politikası / Privacy Policy</h1>
-    <p style="color:#9fb0c2;">Nur Browser &amp; Nur Kalkanı · Son Güncelleme / Last Updated: 2026-12-16</p>
+    <p style="color:#a9b9ca;">Nur Kalkanı · Nur Browser · YtLow · Nur Kalkan (Linux) · Son Güncelleme / Last Updated: 2026-12-22</p>
 
     <div class="card">
       <h2>1. Türkçe Gizlilik Beyanı</h2>
-      <p><strong>Nur Browser</strong> ve <strong>Nur Kalkanı</strong> reklamsız, izleyicisiz ve veri satmayan mahremiyet odaklı uygulamalardır.</p>
+      <p><strong>Nur Ekosistemi</strong> uygulamaları reklamsız, izleyicisiz ve veri satmayan mahremiyet odaklı araçlardır.</p>
       <ul>
-        <li><strong>%100 Cihaz İçi İşleme:</strong> Tarama geçmişi, yer imleri, çerezler, cihaz içi yapay zekâ (ONNX) görsel/video filtreleme, yüklü uygulama listesi (<code>QUERY_ALL_PACKAGES</code>), ekran süresi (<code>PACKAGE_USAGE_STATS</code>) ve Erişilebilirlik Servisi (<code>AccessibilityService</code>) olayları yalnızca cihazınızda işlenir; asla sunucuya gönderilmez.</li>
+        <li><strong>Cihaz İçi İşleme:</strong> Tarama geçmişi, yer imleri, çerezler, cihaz içi yapay zekâ (ONNX) görsel/video filtreleme, yüklü uygulama listesi (<code>QUERY_ALL_PACKAGES</code>), ekran süresi (<code>PACKAGE_USAGE_STATS</code>) ve Erişilebilirlik Servisi (<code>AccessibilityService</code>) olayları yalnızca cihazınızda işlenir; reklam veya izleme amacıyla sunucuya gönderilmez.</li>
         <li><strong>Erişilebilirlik Servisi (Nur Kalkanı):</strong> Yalnızca kullanıcının açık rızası ile seçilen dikkat dağıtıcı bölümleri (YouTube Shorts, Instagram Reels, WhatsApp Durum) kapatmak ve kullanıcının kendi koyduğu vakit/kota kurallarını uygulamak için kullanılır. Sohbet, şifre, banka veya kişisel ekran içerikleri asla okunmaz veya saklanmaz.</li>
-        <li><strong>İsteğe Bağlı Nur Hesabı:</strong> Kullanıcı E-posta OTP veya Google ile Giriş kullanarak Nur Hesabı açtığında yalnızca adı, e-postası, <code>NUR-XXXX-XXXX</code> hesap kimliği, eklediği Sorumluluk Ortağı bağları ve 15 dk geçerli onay istekleri HTTPS/TLS üzerinden Row Level Security (RLS) korumalı Supabase veritabanında tutulur.</li>
+        <li><strong>YtLow (Çevrimdışı Video &amp; Ses Oynatıcı):</strong> İndirilen dosyalar, izleme konumları ve ses dili tercihleri tamamen cihazınızda saklanır. Hesap açma zorunluluğu yoktur; hiçbir izleme analitiği veya üçüncü taraf reklam kütüphanesi içermez.</li>
+        <li><strong>Nur Kalkan (Linux):</strong> DNS, güvenlik duvarı (<code>nftables</code>), Firefox politikası ve süreç kuralları yerel olarak uygulanır. Yalnız kullanıcı terminalden isteğe bağlı olarak <strong>Güvenilir Kişi</strong> onay talebi oluşturursa HTTPS üzerinden Supabase API kullanılır.</li>
+        <li><strong>İsteğe Bağlı Nur Hesabı &amp; Güvenilir Kişi:</strong> E-posta OTP veya Google ile Giriş kullanıldığında yalnızca adı, e-postası, <code>NUR-XXXX-XXXX</code> hesap kimliği, eklediği Güvenilir Kişi bağları, durum bildirimleri ve 15 dk geçerli tekil onay istekleri HTTPS/TLS üzerinden Row Level Security (RLS) korumalı Supabase veritabanında tutulur. Öz-denetim (<code>approver</code>) modunda ekran, geçmiş veya konum paylaşılmaz.</li>
+        <li><strong>İsteğe Bağlı Ebeveyn / Aile Profili (<code>parent_child</code>):</strong> Yalnızca çocuk cihazında açıkça <em>Aile / Veli</em> profili kurulduğunda cihaz adı, pil yüzdesi, koruma skoru, günlük ekran süresi ve velinin gönderdiği politika komutları işlenir. Konum paylaşımı varsayılan olarak kapalıdır; yalnızca çocuk cihazında kullanıcı açıkça izin verirse son bilinen tekil konum güncellenir.</li>
+        <li><strong>Şifreli Bulut Yedekleme (Nur Browser):</strong> İsteğe bağlı açıldığında yer imleri ve tercihler cihazda uçtan uca şifrelenerek (E2EE) saklanır.</li>
         <li><strong>Kalıcı Hesap Silme:</strong> Uygulama içindeki <em>"Hesabımı Kalıcı Sil"</em> düğmesiyle tüm bulut ve kimlik kayıtlarınız anında ve kalıcı olarak silinir.</li>
       </ul>
     </div>
@@ -49,8 +54,10 @@
       <ul>
         <li><strong>On-Device Privacy:</strong> Browsing history, bookmarks, local AI media filtering, installed app policies (<code>QUERY_ALL_PACKAGES</code>), usage statistics (<code>PACKAGE_USAGE_STATS</code>), and <code>AccessibilityService</code> focus rules are processed strictly on-device. Zero messages, passwords, keystrokes, or personal screen contents are collected or transmitted.</li>
         <li><strong>AccessibilityService Disclosure (Nur Kalkanı):</strong> Used exclusively after explicit in-app Prominent Disclosure and user consent to block user-selected distraction feeds (Shorts/Reels/Status) and enforce user-defined schedules and daily quotas.</li>
-        <li><strong>Optional Account Data:</strong> When registering a Nur Account (Email OTP or Google Sign-In) for Accountability Partner features, only display name, email, generated <code>NUR-XXXX-XXXX</code> ID, partner bindings, and 15-minute approval requests are stored on Supabase over HTTPS/TLS with strict RLS. Zero ads, zero third-party data sharing.</li>
-        <li><strong>Account Deletion:</strong> Users can permanently delete their account and all associated cloud records at any time directly inside either app via <strong>"Hesabımı Kalıcı Sil"</strong>, which atomically deletes requests, partner links, profile, and authentication records on the server.</li>
+        <li><strong>YtLow &amp; Nur Kalkan (Linux):</strong> YtLow stores downloads and playback positions strictly on-device with zero required account and zero analytics. Nur Kalkan (Linux) enforces rules locally and contacts Supabase over HTTPS only when a user explicitly submits an optional approval request via CLI.</li>
+        <li><strong>Optional Account Data (Trusted Person / Approver Mode):</strong> When registering a Nur Account (Email OTP or Google Sign-In), only display name, email, generated <code>NUR-XXXX-XXXX</code> ID, Trusted Person links, technical companion pings, and 15-minute approval requests are stored on Supabase over HTTPS/TLS with strict RLS. In self-control mode (<code>approver</code>), zero screen contents, browsing history, or location data are shared.</li>
+        <li><strong>Optional Parent-Child Profile (<code>parent_child</code>):</strong> Only when explicitly paired as <code>parent_child</code>, managed device metadata (device name, battery percentage, shield score, daily screen time summary) and parent policy commands are synced via RLS-protected tables. Location sharing is <strong>opt-in and disabled by default</strong>; last-known location is uploaded only if explicitly enabled and granted Android runtime permission.</li>
+        <li><strong>Zero Ads &amp; Account Deletion:</strong> Zero ads, zero third-party data sharing. Users can permanently delete their account and all associated cloud records at any time directly inside Nur Kalkanı or Nur Browser via <strong>"Hesabımı Kalıcı Sil"</strong>, which atomically deletes requests, links, profile, and authentication records on the server.</li>
       </ul>
     </div>
   </div>
