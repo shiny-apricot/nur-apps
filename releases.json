@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:35:28Z",
+  "generated_at": "2026-12-22T15:44:12Z",
   "repo": "shiny-apricot/nur-apps",
   "apps": {
     "nur-kalkani": {
@@ -16,7 +16,7 @@
       "release_url": "https://github.com/shiny-apricot/nur-apps/releases/tag/nur-browser-v2.6.0",
       "published_at": "2026-12-22T14:56:23Z",
       "primary_apk_url": "https://github.com/shiny-apricot/nur-apps/releases/download/nur-browser-v2.6.0/Nur-Browser-v2.6.0-arm64-v8a.apk",
-      "primary_size_mb": 40.5,
+      "primary_size_mb": 40.7,
       "arm32_apk_url": "https://github.com/shiny-apricot/nur-apps/releases/download/nur-browser-v2.6.0/Nur-Browser-v2.6.0-armeabi-v7a.apk"
     },
     "ytlow": {
