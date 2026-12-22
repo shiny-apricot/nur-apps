@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T18:18:43Z",
+  "generated_at": "2026-12-22T18:19:46Z",
   "repo": "shiny-apricot/nur-apps",
   "apps": {
     "nur-kalkani": {
-      "version": "4.1.0",
-      "tag": "nur-kalkani-v4.1.0",
-      "release_url": "https://github.com/shiny-apricot/nur-apps/releases/tag/nur-kalkani-v4.1.0",
-      "published_at": "2026-12-22T17:52:55Z",
-      "primary_apk_url": "https://github.com/shiny-apricot/nur-apps/releases/download/nur-kalkani-v4.1.0/Nur-Kalkani-v4.1.0-universal.apk",
+      "version": "4.2.0",
+      "tag": "nur-kalkani-v4.2.0",
+      "release_url": "https://github.com/shiny-apricot/nur-apps/releases/tag/nur-kalkani-v4.2.0",
+      "published_at": "2026-12-22T18:19:42Z",
+      "primary_apk_url": "https://github.com/shiny-apricot/nur-apps/releases/download/nur-kalkani-v4.2.0/Nur-Kalkani-v4.2.0-universal.apk",
       "primary_size_mb": 2.4
     },
     "nur-browser": {
