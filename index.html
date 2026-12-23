@@ -73,6 +73,129 @@
       gap: 10px;
       margin-top: 22px;
     }
+    .trust-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+      margin-top: 22px;
+      text-align: left;
+    }
+    .trust-item {
+      background: rgba(16, 185, 129, 0.08);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    .trust-item strong { display: block; color: #6ee7b7; font-size: 14.5px; margin-bottom: 4px; }
+    .trust-item span { color: #e2e8f0; font-size: 13.5px; }
+    .starter-banner {
+      margin-top: 18px;
+      background: var(--surface);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      border-radius: 16px;
+      padding: 14px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      text-align: left;
+    }
+    .starter-banner p { margin: 0; font-size: 14.5px; color: #e2e8f0; flex: 1; min-width: 220px; }
+    .privacy-compare {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .pcomp-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 18px;
+    }
+    .pcomp-card.no { border-color: rgba(248, 113, 113, 0.45); }
+    .pcomp-card.yes { border-color: rgba(16, 185, 129, 0.55); }
+    .pcomp-card h3 { margin: 0 0 8px; font-size: 15.5px; }
+    .pcomp-card.no h3 { color: #fca5a5; }
+    .pcomp-card.yes h3 { color: #6ee7b7; }
+    .pcomp-card ul { margin: 0; padding-left: 18px; font-size: 14px; color: #e2e8f0; }
+    .pcomp-card li { margin-bottom: 6px; }
+    .demo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .demo-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .demo-card h3 { margin: 0; font-size: 15.5px; color: #f8fafc; }
+    .demo-stage {
+      background: #0b1116;
+      border: 1px solid #2b3c4d;
+      border-radius: 12px;
+      padding: 12px;
+      min-height: 118px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 8px;
+      position: relative;
+      overflow: hidden;
+    }
+    .demo-img-box {
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: all 0.25s ease;
+    }
+    .demo-img-safe {
+      background: #14222e;
+      color: #cbd5e1;
+      border: 1px solid #2a3c4d;
+    }
+    .demo-img-risk {
+      background: #3f1d28;
+      color: #fecdd3;
+      border: 1px solid #9f1239;
+    }
+    .demo-img-risk.shielded {
+      background: #064e3b;
+      color: #a7f3d0;
+      border: 1px solid #10b981;
+    }
+    .demo-banner {
+      background: #064e3b;
+      color: #ecfdf5;
+      border: 1px solid #10b981;
+      border-radius: 10px;
+      padding: 9px 11px;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    .demo-btn-row { display: flex; gap: 8px; }
+    .demo-btn {
+      flex: 1;
+      min-height: 44px;
+      border-radius: 10px;
+      border: 1px solid #475d73;
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      padding: 8px 10px;
+    }
+    .demo-btn.primary { background: var(--primary); color: var(--primary-ink); border-color: var(--primary); }
     .example-row {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -338,31 +461,90 @@
 <body>
   <div class="wrap">
     <header>
-      <div class="pill">Tamamen Ücretsiz · Reklamsız · Abonelik Yok</div>
-      <h1>Telefonunuzu ve bilgisayarınızı daha huzurlu kullanın.</h1>
+      <div class="pill">Tamamen Ücretsiz · Reklamsız · Abonelik Yok · Cihaz İçi</div>
+      <h1>Telefonunuz sizin emrinizde olsun, algoritmaların değil.</h1>
       <p class="sub">
-        Kısa video tuzaklarını kapatan, uygunsuz görüntüleri otomatik gizleyen ve dersleri reklamsız izleten 4 sade araç. Karmaşık ayar yok, gizli ücret yok.
+        Gözünüzü, vaktinizi ve ailenizi koruyan; tamamen cihazınızda çalışan, reklamsız ve ücretsiz 4 sade araç.
       </p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="#appsGrid">Ücretsiz İndir</a>
+        <a class="btn btn-primary" href="#card-nur-browser">Nur Browser ile Başla (1 dk)</a>
+        <a class="btn btn-secondary" href="#card-nur-kalkani">Nur Kalkanı (Tam Cihaz)</a>
         <a class="btn btn-secondary" href="#senaryolar">Hangisi Bana Lazım?</a>
+      </div>
+
+      <!-- 3 Fear-Killer Trust Strip (Privacy, Nothing Breaks, Effortless & Free) -->
+      <div class="trust-strip" aria-label="Temel Güvenceler">
+        <div class="trust-item">
+          <strong>Mahremiyetiniz Tamdır</strong>
+          <span>Ekranınız, mesajlarınız ve fotoğraflarınız sunucuya gitmez; görsel koruma internet olmadan telefonunuzda çalışır.</span>
+        </div>
+        <div class="trust-item">
+          <strong>Önemli İşleriniz Bozulmaz</strong>
+          <span>Banka, e-Devlet, WhatsApp sohbetleri, harita ve okul uygulamalarına asla dokunmaz.</span>
+        </div>
+        <div class="trust-item">
+          <strong>60 Saniyede, Ücretsiz</strong>
+          <span>Bilgisayar gerekmez, hesap silme gerekmez. Gizli abonelik veya reklam yoktur.</span>
+        </div>
+      </div>
+
+      <div class="starter-banner">
+        <p><strong>Nereden başlasam?</strong> İlk kez deniyorsanız önce sıfır riskli <strong>Nur Browser</strong> ile başlayın — reklamsız ve temiz interneti 1 dakikada görün; isterseniz sonra <strong>Nur Kalkanı</strong> ekleyin.</p>
+        <a class="btn btn-secondary" href="#appsGrid">Tüm Uygulamaları Gör</a>
       </div>
 
       <div class="example-row">
         <div class="example-card">
           <p class="quote">“2 dakika bakayım derken 2 saatim gidiyor.”</p>
-          <p class="ans">→ <strong>Nur Kalkanı</strong> kısa videoları kapatır, gece telefonunuzu dinlendirir.</p>
+          <p class="ans">→ <strong>Nur Kalkanı</strong> (Vakit &amp; İrade Muhafızı) kısa videoları kapatır, gece telefonunuzu dinlendirir.</p>
         </div>
         <div class="example-card">
-          <p class="quote">“İnternette istemediğim resimler çıkmasın.”</p>
-          <p class="ans">→ <strong>Nur Browser</strong> uygunsuz görüntüleri telefonunuzun içinde kapatır.</p>
+          <p class="quote">“İnternette istemediğim resimler gözüme değmesin.”</p>
+          <p class="ans">→ <strong>Nur Browser</strong> (Temiz Pencere) uygunsuz görüntüleri telefonunuzun içinde kapatır.</p>
         </div>
         <div class="example-card">
-          <p class="quote">“Ders veya sohbeti reklamsız, internetsiz dinleyeyim.”</p>
-          <p class="ans">→ <strong>YtLow</strong> küçük boyutta indirir, ekran kapalıyken de çalar.</p>
+          <p class="quote">“Ders veya sohbeti reklamsız, internetsiz izleyeyim.”</p>
+          <p class="ans">→ <strong>YtLow</strong> küçük boyutta indirir; dersleri önerisiz izletir, sohbetleri ekran kapalı çalar.</p>
         </div>
       </div>
     </header>
+
+    <!-- Interactive "Show, Don't Tell" Live Previews (0 KB extra bandwidth) -->
+    <section id="canli-onizleme">
+      <div class="section-head">
+        <h2>Anlatmak Yerine Gösterelim (Canlı Deneyin)</h2>
+        <p>İndirmeden önce 3 temel korumanın telefonunuzda nasıl çalıştığını dokunarak test edin.</p>
+      </div>
+      <div class="demo-grid">
+        <div class="demo-card">
+          <h3>1. Nur Browser · Göz Muhafazası</h3>
+          <div class="demo-stage">
+            <div class="demo-img-box demo-img-safe">📰 Normal haber fotoğrafı — dokunulmaz ✓</div>
+            <div class="demo-img-box demo-img-risk shielded" id="demoBlurTarget">🛡️ Uygunsuz görsel cihaz içinde kapatıldı</div>
+          </div>
+          <button class="demo-btn primary" type="button" id="btnDemoBlur">Kalkanı Geçici Kapat / Aç</button>
+        </div>
+
+        <div class="demo-card">
+          <h3>2. Nur Kalkanı · Kısa Video Freni</h3>
+          <div class="demo-stage" id="demoReelsStage">
+            <div class="demo-img-box demo-img-safe" id="demoReelsMsg">▶ Bir derse bakarken yanlışlıkla Shorts sekmesine dokundunuz…</div>
+          </div>
+          <button class="demo-btn primary" type="button" id="btnDemoReels">Shorts'a Dokun (Canlı Dene)</button>
+        </div>
+
+        <div class="demo-card">
+          <h3>3. Güvenilir Ortağım · Tekil İzin</h3>
+          <div class="demo-stage">
+            <div class="demo-img-box demo-img-safe" id="demoPartnerMsg">📩 Talep: “15 dk YouTube izni”<br /><span style="font-size:12px;color:#94a3b8;">Mesajlar / Geçmiş / Ekran: Görüntülenemez 🔒</span></div>
+          </div>
+          <div class="demo-btn-row">
+            <button class="demo-btn primary" type="button" id="btnDemoApprove">Onayla ✓</button>
+            <button class="demo-btn" type="button" id="btnDemoReject">Reddet</button>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- Simple Need Switcher -->
     <section id="senaryolar">
@@ -373,6 +555,7 @@
       <div class="persona-tabs" role="tablist" aria-label="Kullanım örnekleri">
         <button class="ptab" id="tab-student" type="button" role="tab" aria-selected="true" aria-controls="personaPanel" data-persona="student">📚 Ders Çalışıyorum</button>
         <button class="ptab" id="tab-parent" type="button" role="tab" aria-selected="false" aria-controls="personaPanel" data-persona="parent">👨‍👩‍👧 Çocuğum İçin</button>
+        <button class="ptab" id="tab-spiritual" type="button" role="tab" aria-selected="false" aria-controls="personaPanel" data-persona="spiritual">🌿 Göz Muhafazası &amp; Huzur</button>
         <button class="ptab" id="tab-night" type="button" role="tab" aria-selected="false" aria-controls="personaPanel" data-persona="night">🌙 Gece Bırakamıyorum</button>
         <button class="ptab" id="tab-listen" type="button" role="tab" aria-selected="false" aria-controls="personaPanel" data-persona="listen">🎧 Sohbet / Podcast</button>
         <button class="ptab" id="tab-quota" type="button" role="tab" aria-selected="false" aria-controls="personaPanel" data-persona="quota">📶 Paketim Çabuk Bitiyor</button>
@@ -391,11 +574,11 @@
     </div>
 
     <main class="grid" id="appsGrid">
-      <article class="card card-featured" data-app="nur-kalkani">
+      <article class="card card-featured" id="card-nur-kalkani" data-app="nur-kalkani">
         <div>
           <div class="card-head">
             <h2 class="app-title">🛡️ Nur Kalkanı</h2>
-            <span class="ver" id="ver-nur-kalkani">v4.2.0</span>
+            <span class="ver" id="ver-nur-kalkani">v4.3.0</span>
           </div>
           <p class="who-tag">Telefonun genelini korur</p>
           <p class="desc">Mesajlaşmanıza dokunmadan kısa videoları (Shorts, Reels, WhatsApp Durum) kapatır, zararlı siteleri engeller ve koyduğunuz kuralları bozmanızı zorlaştırır.</p>
@@ -412,11 +595,11 @@
         </div>
       </article>
 
-      <article class="card" data-app="nur-browser">
+      <article class="card" id="card-nur-browser" data-app="nur-browser">
         <div>
           <div class="card-head">
             <h2 class="app-title">🌐 Nur Browser</h2>
-            <span class="ver" id="ver-nur-browser">v2.8.0</span>
+            <span class="ver" id="ver-nur-browser">v2.9.0</span>
           </div>
           <p class="who-tag">Temiz ve az internet harcayan tarayıcı</p>
           <p class="desc">Sayfalardaki uygunsuz resim ve videoları telefonunuzun içinde otomatik gizler, reklamları kapatır ve internet paketinizi korur.</p>
@@ -438,7 +621,7 @@
         <div>
           <div class="card-head">
             <h2 class="app-title">🎬 YtLow</h2>
-            <span class="ver" id="ver-ytlow">v2.2.1</span>
+            <span class="ver" id="ver-ytlow">v2.2.2</span>
           </div>
           <p class="who-tag">Reklamsız ve internetsiz YouTube oynatıcı</p>
           <p class="desc">Ders videolarını küçük boyutta indirip internetsiz izlemenizi, sohbet ve podcast yayınlarını ekran kapalıyken dinlemenizi sağlar.</p>
@@ -532,6 +715,25 @@
           <p>Yakınınız mesajlarınızı veya gezdiğiniz siteleri <strong>asla görmez</strong>. Yalnız sizin gönderdiğiniz tekil talebi (ör. <em>“15 dk YouTube”</em>) onaylar.</p>
         </div>
       </div>
+
+      <div class="privacy-compare" aria-label="Güvenilir Ortağım Mahremiyet Sınırı">
+        <div class="pcomp-card no">
+          <h3>❌ Güvenilir Ortağınız Bunları ASLA Görmez</h3>
+          <ul>
+            <li>WhatsApp mesajlarınız, rehberiniz ve fotoğraflarınız</li>
+            <li>Gezdiğiniz web siteleri veya arama geçmişiniz</li>
+            <li>Canlı ekranınız veya konumunuz</li>
+          </ul>
+        </div>
+        <div class="pcomp-card yes">
+          <h3>✅ Yalnızca Bunu Görür</h3>
+          <ul>
+            <li>Sizin bilinçli olarak gönderdiğiniz tekil izin isteği (ör. <em>“15 dk YouTube izni”</em>)</li>
+            <li>Onayla veya Reddet düğmesi</li>
+            <li>İzin süresi dolunca kalkan kendiliğinden geri kapanır</li>
+          </ul>
+        </div>
+      </div>
     </section>
 
     <!-- Simple Phone Install Guide -->
@@ -539,7 +741,7 @@
       <h2>Telefona Nasıl Kurulur? (İlk Kez Kuranlar İçin)</h2>
       <ol class="steps">
         <li>Yukarıdan istediğiniz uygulamanın <strong>Android İçin İndir</strong> butonuna dokunun.</li>
-        <li>İnen dosyaya dokunun. Telefon sorarsa <strong>“Bu kaynaktan yüklemeye izin ver”</strong> seçeneğini açıp <strong>Yükle</strong> deyin.</li>
+        <li>İnen dosyaya dokunun. Android <em>“Bilinmeyen uygulama”</em> veya <em>“Bu kaynaktan yüklemeye izin ver”</em> uyarısı gösterebilir — bu, Play Store dışından indirilen her uygulama için Android'in standart sorusudur. <strong>Ayarlar → İzin ver → Yükle</strong> demeniz yeterlidir.</li>
         <li>Uygulamayı açın ve ekrandaki 1 dakikalık rehberi takip edin. Yeni sürüm çıktığında uygulama içinden kendisi haber verir.</li>
       </ol>
       <div class="note">
@@ -610,13 +812,23 @@
       },
       parent: {
         painTitle: "Sizin Yaşadığınız Durum",
-        pain: "Çocuğunuzun telefonunda aniden çıkan uygunsuz görüntüler ve gece ekran başında kalması sizi endişelendiriyor.",
+        pain: "Her akşam “telefonu bırak” tartışması etmek istemiyorsunuz; hem çocuğunuzun okul ve mesaj işleri bozulmasın hem de zararlı içerikler uzak dursun istiyorsunuz.",
         solTitle: "Çözüm Çok Basit",
         steps: [
-          "<strong>Nur Kalkanı:</strong> Zararlı siteleri kapatır, uyku saatinde oyun ve sosyal medyayı dinlendirir; isterseniz uzaktan süre sınırı koyabilirsiniz.",
+          "<strong>Nur Kalkanı:</strong> EBA, okul grupları ve aramalar hep açık kalır; uyku saatinde oyun ve kısa videolar sakinçe dinlenir.",
           "<strong>Nur Browser:</strong> Uygunsuz görüntüleri telefonun içinde otomatik gizler; site başına günlük dakika sınırı koyabilirsiniz."
         ],
         rec: "Önerilen: 🛡️ Nur Kalkanı + 🌐 Nur Browser"
+      },
+      spiritual: {
+        painTitle: "Sizin Yaşadığınız Durum",
+        pain: "Haber okurken veya araştırma yaparken istemeden karşılaşılan görüntülerden gözünüzü korumak, akşamları kısa videolarda heba olan vaktin bereketini geri kazanmak istiyorsunuz.",
+        solTitle: "Çözüm Çok Basit",
+        steps: [
+          "<strong>Göz Muhafazası (Nur Browser):</strong> İstemeden çıkan uygunsuz görüntüler internet bağlantısına gönderilmeden doğrudan telefonun içinde bulanıklaşır.",
+          "<strong>Kardeşle Mahremiyetli Destek (Güvenilir Ortağım):</strong> Yakın bir kardeşinizle 2 saniyede karekod okutup eşleşin; ekranınızı ve mesajlarınızı asla görmeden iradenize destek olsun."
+        ],
+        rec: "Önerilen: 🌐 Nur Browser + 🛡️ Nur Kalkanı"
       },
       night: {
         painTitle: "Sizin Yaşadığınız Durum",
@@ -699,6 +911,52 @@
       });
     });
     renderPersona('student', false);
+
+    // Interactive 3 live before/after demos
+    const demoBlurTarget = document.getElementById('demoBlurTarget');
+    const btnDemoBlur = document.getElementById('btnDemoBlur');
+    if (demoBlurTarget && btnDemoBlur) {
+      let shielded = true;
+      btnDemoBlur.addEventListener('click', () => {
+        shielded = !shielded;
+        demoBlurTarget.classList.toggle('shielded', shielded);
+        demoBlurTarget.textContent = shielded
+          ? '🛡️ Uygunsuz görsel cihaz içinde kapatıldı'
+          : '⚠️ Kalkan kapalıyken rahatsız edici reklam/görsel aniden görünür';
+      });
+    }
+
+    const demoReelsStage = document.getElementById('demoReelsStage');
+    const btnDemoReels = document.getElementById('btnDemoReels');
+    if (demoReelsStage && btnDemoReels) {
+      let triggered = false;
+      btnDemoReels.addEventListener('click', () => {
+        triggered = !triggered;
+        if (triggered) {
+          demoReelsStage.innerHTML =
+            '<div class="demo-banner">🛡️ Nur Kalkanı · Kısa Video Kalkanı<br />Shorts sekmesi sakinçe kapatıldı; dikkatin korundu.</div>';
+          btnDemoReels.textContent = 'Sıfırla';
+        } else {
+          demoReelsStage.innerHTML =
+            '<div class="demo-img-box demo-img-safe">▶ Bir derse bakarken yanlışlıkla Shorts sekmesine dokundunuz…</div>';
+          btnDemoReels.textContent = "Shorts'a Dokun (Canlı Dene)";
+        }
+      });
+    }
+
+    const demoPartnerMsg = document.getElementById('demoPartnerMsg');
+    const btnDemoApprove = document.getElementById('btnDemoApprove');
+    const btnDemoReject = document.getElementById('btnDemoReject');
+    if (demoPartnerMsg && btnDemoApprove && btnDemoReject) {
+      btnDemoApprove.addEventListener('click', () => {
+        demoPartnerMsg.innerHTML =
+          '✅ 15 dk geçici izin onaylandı.<br /><span style="font-size:12px;color:#6ee7b7;">Süre dolunca kalkan kendiliğinden kapanır; ekran hâlâ gizlidir.</span>';
+      });
+      btnDemoReject.addEventListener('click', () => {
+        demoPartnerMsg.innerHTML =
+          '🛡️ Talep nazikçe reddedildi — irade korundu.<br /><span style="font-size:12px;color:#94a3b8;">Tekrar denemek için Onayla düğmesine basabilirsiniz.</span>';
+      });
+    }
 
     document.querySelectorAll('.copy-btn').forEach(btn => {
       btn.addEventListener('click', async () => {
