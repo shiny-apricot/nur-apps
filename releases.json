@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:56:44Z",
+  "generated_at": "2026-12-24T14:35:23Z",
   "repo": "shiny-apricot/nur-apps",
   "apps": {
     "nur-kalkani": {
@@ -35,6 +35,7 @@
       "published_at": "2026-12-23T22:50:28Z",
       "deb_url": "https://github.com/shiny-apricot/nur-apps/releases/download/nur-kalkan-linux-v0.9.7/nur-kalkan_0.9.7_all.deb",
       "deb_size_kb": 4584,
+      "deb_sha256_url": "https://github.com/shiny-apricot/nur-apps/releases/download/nur-kalkan-linux-v0.9.7/nur-kalkan_0.9.7_all.deb.sha256",
       "tar_url": "https://github.com/shiny-apricot/nur-apps/releases/download/nur-kalkan-linux-v0.9.7/nur-kalkan-linux-v0.9.7.tar.gz"
     }
   }
