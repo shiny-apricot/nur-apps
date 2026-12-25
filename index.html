@@ -531,7 +531,7 @@
       </div>
 
       <div class="starter-banner">
-        <p><strong>Nereden başlasam?</strong> İlk kez deniyorsanız önce sıfır riskli <strong>Nur Tarayıcı</strong> ile başlayın — reklamsız ve temiz interneti 1 dakikada görün; isterseniz sonra <strong>Nur Kalkanı</strong> ekleyin.</p>
+        <p><strong>Nereden başlasam?</strong> İlk kez deniyorsanız en pratik başlangıç olarak <strong>Nur Tarayıcı</strong> ile başlayabilirsiniz — reklamsız ve temiz interneti 1 dakikada görün; ihtiyacınıza göre sonra <strong>Nur Kalkanı</strong> da ekleyebilirsiniz.</p>
         <a class="btn btn-secondary" href="#appsGrid">Tüm Uygulamaları Gör</a>
       </div>
 
@@ -550,43 +550,6 @@
         </div>
       </div>
     </header>
-
-    <!-- Interactive "Show, Don't Tell" Live Previews (0 KB extra bandwidth) -->
-    <section id="canli-onizleme">
-      <div class="section-head">
-        <h2>Anlatmak Yerine Gösterelim (Canlı Deneyin)</h2>
-        <p>İndirmeden önce 3 temel korumanın telefonunuzda nasıl çalıştığını dokunarak test edin.</p>
-      </div>
-      <div class="demo-grid">
-        <div class="demo-card">
-          <h3>1. Nur Tarayıcı · Göz Muhafazası</h3>
-          <div class="demo-stage">
-            <div class="demo-img-box demo-img-safe">📰 Normal haber fotoğrafı — dokunulmaz ✓</div>
-            <div class="demo-img-box demo-img-risk shielded" id="demoBlurTarget">🛡️ Uygunsuz görsel cihaz içinde kapatıldı</div>
-          </div>
-          <button class="demo-btn primary" type="button" id="btnDemoBlur">Kalkanı Geçici Kapat / Aç</button>
-        </div>
-
-        <div class="demo-card">
-          <h3>2. Nur Kalkanı · Kısa Video Freni</h3>
-          <div class="demo-stage" id="demoReelsStage">
-            <div class="demo-img-box demo-img-safe" id="demoReelsMsg">▶ Bir derse bakarken yanlışlıkla Shorts sekmesine dokundunuz…</div>
-          </div>
-          <button class="demo-btn primary" type="button" id="btnDemoReels">Shorts'a Dokun (Canlı Dene)</button>
-        </div>
-
-        <div class="demo-card">
-          <h3>3. Güvenilir Ortağım · Tekil İzin</h3>
-          <div class="demo-stage">
-            <div class="demo-img-box demo-img-safe" id="demoPartnerMsg">📩 Talep: “15 dk YouTube izni”<br /><span style="font-size:12px;color:#94a3b8;">Mesajlar / Geçmiş / Ekran: Görüntülenemez 🔒</span></div>
-          </div>
-          <div class="demo-btn-row">
-            <button class="demo-btn primary" type="button" id="btnDemoApprove">Onayla ✓</button>
-            <button class="demo-btn" type="button" id="btnDemoReject">Reddet</button>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- Simple Need Switcher (4 Main Doors — Cowan 4±1) -->
     <section id="senaryolar">
@@ -679,65 +642,51 @@
       </article>
     </main>
 
-    <!-- Full Linux Download & Simple Guide Section -->
-    <section class="linux-card" id="linuxSection" aria-label="Nur Guardian Linux İndirme ve Kurulum">
-      <div class="card-head" style="flex-wrap:wrap;">
-        <h2 class="app-title">🐧 Nur Guardian (Linux Bilgisayar &amp; Firefox)</h2>
-        <span class="ver" id="ver-nur-kalkan-linux">v0.9.9</span>
-      </div>
-      <p class="who-tag">Nur Kalkanı'nın Ubuntu, Linux Mint ve Debian bilgisayar sürümü</p>
-      <p class="desc">
-        Bilgisayarda zararlı siteleri kapatır, ikinci veya kaçak tarayıcı kurarak kuralı atlatmayı engeller ve gece belirlediğiniz saatte bilgisayarı dinlendirir. <strong>Önce 5 dakikalık güvenli deneme</strong> yapabilirsiniz; süre dolunca her şey kendiliğinden açılır.
-      </p>
-
-      <div class="linux-grid">
-        <div>
-          <h3 style="margin:0 0 8px;font-size:16px;color:#6ee7b7;">1. İndir ve Kur</h3>
-          <div class="actions">
-            <a class="btn btn-primary" id="dl-deb-linux" href="https://github.com/shiny-apricot/nur-apps/releases">Ubuntu / Mint İçin İndir (.deb)</a>
-            <a class="btn btn-secondary" id="dl-tar-linux" href="https://github.com/shiny-apricot/nur-apps/releases">Kaynak Dosya (.tar.gz) &amp; Tüm Sürümler</a>
+    <!-- Compact Linux Card (Ubuntu / Linux Mint / Debian) -->
+    <section class="linux-card" id="linuxSection" aria-label="Nur Guardian Linux İndirme" style="padding:18px 20px;">
+      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;">
+        <div style="flex:1 1 320px;">
+          <div class="card-head" style="margin-bottom:4px;gap:8px;justify-content:flex-start;">
+            <h2 class="app-title" style="font-size:18px;">🐧 Nur Guardian (Linux &amp; Firefox)</h2>
+            <span class="ver" id="ver-nur-kalkan-linux">v1.0.0</span>
           </div>
-          <p class="meta" id="meta-nur-kalkan-linux">İndirdiğiniz <code>.deb</code> dosyasına çift tıklayıp <strong>Kur</strong> demeniz yeterli.</p>
+          <p class="desc" style="margin:0;font-size:13.5px;">
+            Ubuntu, Linux Mint ve Debian bilgisayarlar için sabit DNS, Firefox görsel koruma seviyeleri, kısa video engeli ve 10 dk güvenli deneme.
+          </p>
         </div>
-
-        <div>
-          <h3 style="margin:0 0 8px;font-size:16px;color:#6ee7b7;">2. Basitçe Kullan (Kopyala &amp; Yapıştır)</h3>
-          <p style="margin:0;font-size:13.5px;color:#cbd5e1;"><strong>5 dk güvenli deneme</strong> (korkmadan deneyin, sonra otomatik açılır):</p>
-          <div class="cmd-box">
-            <code id="cmd-linux-test">sudo nur-kalkan apply --test</code>
-            <button class="copy-btn" type="button" data-copy="cmd-linux-test">Kopyala</button>
-          </div>
-          <p style="margin:8px 0 0;font-size:13.5px;color:#cbd5e1;"><strong>Beğenirseniz kalıcı yapın:</strong></p>
-          <div class="cmd-box">
-            <code id="cmd-linux-seal">sudo nur-kalkan seal</code>
-            <button class="copy-btn" type="button" data-copy="cmd-linux-seal">Kopyala</button>
-          </div>
-          <p style="margin:8px 0 0;font-size:13.5px;color:#cbd5e1;"><strong>Her şeyi eski hâline döndür / kilit aç:</strong></p>
-          <div class="cmd-box">
-            <code id="cmd-linux-unlock">sudo nur-kalkan unlock</code>
-            <button class="copy-btn" type="button" data-copy="cmd-linux-unlock">Kopyala</button>
-          </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+          <a class="btn btn-primary" id="dl-deb-linux" href="https://github.com/shiny-apricot/nur-apps/releases" style="width:auto;padding:10px 16px;">Linux İndir (.deb)</a>
+          <a class="btn btn-secondary" id="dl-tar-linux" href="https://github.com/shiny-apricot/nur-apps/releases" style="width:auto;padding:10px 14px;">Kaynak (.tar.gz)</a>
         </div>
       </div>
-
-      <details class="faq" style="margin-top:14px;margin-bottom:0;">
-        <summary>Linux için diğer faydalı komutlar ve görsel ekran</summary>
+      <div class="meta" id="meta-nur-kalkan-linux" style="margin-top:8px;">İndirdiğiniz <code>.deb</code> dosyasına çift tıklayıp <strong>Kur</strong> demeniz yeterli.</div>
+      <details class="faq" style="margin-top:10px;margin-bottom:0;padding:10px 14px;">
+        <summary>Linux kurulum ve komut özeti (isteğe bağlı)</summary>
         <ul>
-          <li><strong>Görsel pencereyi aç (filtre sıkılığı ve kısa video seçenekleri):</strong> <code>nur-kalkan-gui</code></li>
-          <li><strong>Windows + Linux (çift sistem) şifresiz Windows açılış onarımı:</strong> <code>sudo nur-kalkan repair-grub-dualboot</code></li>
-          <li><strong>Terminalden kurulum (dosyayı indirdikten sonra):</strong> <code>sudo apt install ./nur-kalkan_*.deb</code></li>
-          <li><strong>Güvenilir Ortağım'dan izin iste:</strong> <code>nur-kalkan request-approval --help</code></li>
-          <li><strong>İstemezseniz kaldırma:</strong> <code>sudo apt remove nur-kalkan</code> (önce kilitleri kendisi açar).</li>
+          <li><strong>Görsel pencere:</strong> <code>nur-kalkan-gui</code></li>
+          <li><strong>10 dk güvenli deneme / kalıcı mühür / kilidi aç:</strong> <code>sudo nur-kalkan apply --test</code> · <code>sudo nur-kalkan seal</code> · <code>sudo nur-kalkan unlock</code></li>
+          <li><strong>Windows + Linux (çift sistem) şifresiz açılış onarımı:</strong> <code>sudo nur-kalkan repair-grub-dualboot</code></li>
         </ul>
       </details>
     </section>
 
-    <!-- How Trusted Partner Works (Plain Words) -->
-    <section>
+    <!-- Trusted Partner: What, Why, How (Plain Words) -->
+    <section id="guvenilir-ortagim">
       <div class="section-head">
-        <h2>Güvenilir Ortağım Nasıl Çalışır?</h2>
-        <p>Kendi koyduğunuz şifreyi zorlandığınız anda yine siz bilirsiniz. Güvendiğiniz bir yakınınızla 2 saniyede destek kurun:</p>
+        <h2>Güvenilir Ortağım Nedir? Neden Gerekli?</h2>
+        <p>Kendi kendine dijital disiplin kurmanın en zor yanı, yorgun veya dürtü anında kendi koyduğunuz şifreyi yine kendinizin bilmesidir.</p>
       </div>
+
+      <div class="info-box" style="margin-top:0;margin-bottom:16px;padding:18px 20px;">
+        <p style="margin:0 0 8px;font-size:14.5px;color:#e2e8f0;line-height:1.6;">
+          <strong>Güvenilir Ortağım</strong>, güvendiğiniz bir yakınınızı (eşiniz, anne-babanız veya samimi bir dostunuz) telefonunuzdaki kurallar için <strong>gönüllü bir irade destekçisi</strong> olarak eklemenizi sağlar.
+        </p>
+        <p style="margin:0;font-size:14px;color:#cbd5e1;line-height:1.6;">
+          <strong>Ne işe yarar?</strong> Anlık zaaf anlarında kurallarınızı tek başınıza bozmanızı önler; gerçekten acil bir işiniz olduğunda ise yakınınız kendi telefonundan 10 saniyede süreli izin verebilir — üstelik mesajlarınızı, fotoğraflarınızı veya gezdiğiniz siteleri <strong>hiç görmeden</strong>.
+        </p>
+      </div>
+
+      <h3 style="margin:0 0 12px;font-size:17px;color:#f8fafc;">Nasıl Çalışır? (3 Basit Adım)</h3>
       <div class="flow-grid">
         <div class="flow-card">
           <span class="flow-step">1. Adım</span>
@@ -884,7 +833,7 @@
         pain: "Bilgisayarda tarayıcı eklentileri kolayca kapatılabiliyor, yeni tarayıcı kurarak kurallar aşılabiliyor veya Firefox üzerinde akıcı görsel filtreleme ve kısa video kontrolü arıyorsunuz.",
         solTitle: "Çözüm Çok Basit",
         steps: [
-          "<strong>Görsel Kontrol Merkezi:</strong> Firefox görsel filtre sıkılığını (%75–%95), YouTube Shorts, Instagram Reels ve WhatsApp Web Durum engelini tek pencereden seçin.",
+          "<strong>Görsel Kontrol Merkezi:</strong> Firefox görsel koruma seviyesini, YouTube Shorts, Instagram Reels ve WhatsApp Web Durum engelini tek pencereden seçin.",
           "<strong>Çift Sistem (Windows + Linux) Dostu:</strong> Hem Windows hem Linux normal açılışta şifresiz açılır; önce 5–10 dakikalık güvenli deneme yapabilirsiniz."
         ],
         rec: "Önerilen: 🐧 Nur Guardian (Linux & Firefox)"
@@ -930,52 +879,6 @@
       });
     });
     renderPersona('irade', false);
-
-    // Interactive 3 live before/after demos
-    const demoBlurTarget = document.getElementById('demoBlurTarget');
-    const btnDemoBlur = document.getElementById('btnDemoBlur');
-    if (demoBlurTarget && btnDemoBlur) {
-      let shielded = true;
-      btnDemoBlur.addEventListener('click', () => {
-        shielded = !shielded;
-        demoBlurTarget.classList.toggle('shielded', shielded);
-        demoBlurTarget.textContent = shielded
-          ? '🛡️ Uygunsuz görsel cihaz içinde kapatıldı'
-          : '⚠️ Kalkan kapalıyken rahatsız edici reklam/görsel aniden görünür';
-      });
-    }
-
-    const demoReelsStage = document.getElementById('demoReelsStage');
-    const btnDemoReels = document.getElementById('btnDemoReels');
-    if (demoReelsStage && btnDemoReels) {
-      let triggered = false;
-      btnDemoReels.addEventListener('click', () => {
-        triggered = !triggered;
-        if (triggered) {
-          demoReelsStage.innerHTML =
-            '<div class="demo-banner">🛡️ Nur Kalkanı · Kısa Video Kalkanı<br />Shorts sekmesi sakinçe kapatıldı; dikkatin korundu.</div>';
-          btnDemoReels.textContent = 'Sıfırla';
-        } else {
-          demoReelsStage.innerHTML =
-            '<div class="demo-img-box demo-img-safe">▶ Bir derse bakarken yanlışlıkla Shorts sekmesine dokundunuz…</div>';
-          btnDemoReels.textContent = "Shorts'a Dokun (Canlı Dene)";
-        }
-      });
-    }
-
-    const demoPartnerMsg = document.getElementById('demoPartnerMsg');
-    const btnDemoApprove = document.getElementById('btnDemoApprove');
-    const btnDemoReject = document.getElementById('btnDemoReject');
-    if (demoPartnerMsg && btnDemoApprove && btnDemoReject) {
-      btnDemoApprove.addEventListener('click', () => {
-        demoPartnerMsg.innerHTML =
-          '✅ 15 dk geçici izin onaylandı.<br /><span style="font-size:12px;color:#6ee7b7;">Süre dolunca kalkan kendiliğinden kapanır; ekran hâlâ gizlidir.</span>';
-      });
-      btnDemoReject.addEventListener('click', () => {
-        demoPartnerMsg.innerHTML =
-          '🛡️ Talep nazikçe reddedildi — irade korundu.<br /><span style="font-size:12px;color:#94a3b8;">Tekrar denemek için Onayla düğmesine basabilirsiniz.</span>';
-      });
-    }
 
     document.querySelectorAll('.copy-btn').forEach(btn => {
       btn.addEventListener('click', async () => {
