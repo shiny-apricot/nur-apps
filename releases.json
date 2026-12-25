@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:01:43Z",
+  "generated_at": "2026-12-25T07:04:34Z",
   "repo": "shiny-apricot/nur-apps",
   "apps": {
     "nur-kalkani": {
@@ -20,13 +20,13 @@
       "arm32_apk_url": "https://github.com/shiny-apricot/nur-apps/releases/download/nur-browser-v2.9.0/Nur-Browser-v2.9.0-armeabi-v7a.apk"
     },
     "ytlow": {
-      "version": "2.2.2",
-      "tag": "ytlow-v2.2.2",
-      "release_url": "https://github.com/shiny-apricot/nur-apps/releases/tag/ytlow-v2.2.2",
-      "published_at": "2026-12-22T21:10:49Z",
-      "primary_apk_url": "https://github.com/shiny-apricot/nur-apps/releases/download/ytlow-v2.2.2/YtLow-v2.2.2-arm64-v8a.apk",
+      "version": "2.2.3",
+      "tag": "ytlow-v2.2.3",
+      "release_url": "https://github.com/shiny-apricot/nur-apps/releases/tag/ytlow-v2.2.3",
+      "published_at": "2026-12-25T07:03:54Z",
+      "primary_apk_url": "https://github.com/shiny-apricot/nur-apps/releases/download/ytlow-v2.2.3/YtLow-v2.2.3-arm64-v8a.apk",
       "primary_size_mb": 61.8,
-      "arm32_apk_url": "https://github.com/shiny-apricot/nur-apps/releases/download/ytlow-v2.2.2/YtLow-v2.2.2-armeabi-v7a.apk"
+      "arm32_apk_url": "https://github.com/shiny-apricot/nur-apps/releases/download/ytlow-v2.2.3/YtLow-v2.2.3-armeabi-v7a.apk"
     },
     "nur-kalkan-linux": {
       "version": "0.9.9",
