@@ -421,6 +421,48 @@
       font-size: 13.5px;
       border: 1px solid rgba(253, 230, 138, 0.35);
     }
+    .restricted-guide {
+      margin-top: 16px;
+      background: #101922;
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+    .restricted-guide h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      color: #7dd3fc;
+    }
+    .restricted-mock {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin: 10px 0 6px;
+    }
+    .rmock-step {
+      flex: 1;
+      min-width: 195px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 13.5px;
+      color: #e2e8f0;
+    }
+    .rmock-dots {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: var(--primary-soft);
+      border: 1px solid rgba(16, 185, 129, 0.55);
+      color: #6ee7b7;
+      font-weight: 800;
+      margin: 0 3px;
+    }
     details.faq {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -546,31 +588,28 @@
       </div>
     </section>
 
-    <!-- Simple Need Switcher -->
+    <!-- Simple Need Switcher (4 Main Doors — Cowan 4±1) -->
     <section id="senaryolar">
       <div class="section-head">
-        <h2>Sizin Durumunuz Hangisi?</h2>
-        <p>Size en yakın olanı seçin, hangi uygulamayı kurmanız gerektiğini hemen görün.</p>
+        <h2>Sizin İhtiyacınız Hangisi? (4 Ana Kapı)</h2>
+        <p>Size en yakın kapıyı seçin, hangi aracı kurmanız gerektiğini tek bakışta görün.</p>
       </div>
-      <div class="persona-tabs" role="tablist" aria-label="Kullanım örnekleri">
-        <button class="ptab" id="tab-student" type="button" role="tab" aria-selected="true" aria-controls="personaPanel" data-persona="student">📚 Ders Çalışıyorum</button>
-        <button class="ptab" id="tab-parent" type="button" role="tab" aria-selected="false" aria-controls="personaPanel" data-persona="parent">👨‍👩‍👧 Çocuğum İçin</button>
-        <button class="ptab" id="tab-spiritual" type="button" role="tab" aria-selected="false" aria-controls="personaPanel" data-persona="spiritual">🌿 Göz Muhafazası &amp; Huzur</button>
-        <button class="ptab" id="tab-night" type="button" role="tab" aria-selected="false" aria-controls="personaPanel" data-persona="night">🌙 Gece Bırakamıyorum</button>
-        <button class="ptab" id="tab-listen" type="button" role="tab" aria-selected="false" aria-controls="personaPanel" data-persona="listen">🎧 Sohbet / Podcast</button>
-        <button class="ptab" id="tab-quota" type="button" role="tab" aria-selected="false" aria-controls="personaPanel" data-persona="quota">📶 Paketim Çabuk Bitiyor</button>
-        <button class="ptab" id="tab-linux" type="button" role="tab" aria-selected="false" aria-controls="personaPanel" data-persona="linux">💻 Linux Bilgisayar</button>
+      <div class="persona-tabs" role="tablist" aria-label="Kullanım kapıları">
+        <button class="ptab" id="tab-irade" type="button" role="tab" aria-selected="true" aria-controls="personaPanel" data-persona="irade">🌿 Göz &amp; İrade</button>
+        <button class="ptab" id="tab-parent" type="button" role="tab" aria-selected="false" aria-controls="personaPanel" data-persona="parent">👨‍👩‍👧 Aile &amp; Çocuk</button>
+        <button class="ptab" id="tab-student" type="button" role="tab" aria-selected="false" aria-controls="personaPanel" data-persona="student">📚 Ders &amp; Odak</button>
+        <button class="ptab" id="tab-linux" type="button" role="tab" aria-selected="false" aria-controls="personaPanel" data-persona="linux">💻 Bilgisayar (Linux &amp; Firefox)</button>
       </div>
-      <div class="persona-panel" id="personaPanel" role="tabpanel" aria-live="polite" aria-labelledby="tab-student"></div>
+      <div class="persona-panel" id="personaPanel" role="tabpanel" aria-live="polite" aria-labelledby="tab-irade"></div>
       <noscript>
-        <div class="note">Ders ve odak için <strong>Nur Kalkanı + YtLow</strong>, temiz internet ve aile için <strong>Nur Kalkanı + Nur Tarayıcı</strong> indirebilirsiniz.</div>
+        <div class="note">Göz ve aile koruması için <strong>Nur Tarayıcı + Nur Kalkanı</strong>, ders ve odak için <strong>YtLow + Nur Kalkanı</strong>, bilgisayar için <strong>Nur Guardian (Linux)</strong> indirebilirsiniz.</div>
       </noscript>
     </section>
 
     <!-- Android Apps -->
     <div class="section-head">
       <h2>3 Ücretsiz Telefon Uygulaması (Android)</h2>
-      <p>Tek başına kurup kullanabilir veya birlikte çalıştırabilirsiniz.</p>
+      <p>Tek başına kurup kullanabilir veya birlikte çalıştırabilirsiniz. <em>(İngilizce, Linux ve Firefox mağazasındaki ortak adımız: <strong>Nur Guardian</strong>)</em></p>
     </div>
 
     <main class="grid" id="appsGrid">
@@ -578,9 +617,9 @@
         <div>
           <div class="card-head">
             <h2 class="app-title">🛡️ Nur Kalkanı</h2>
-            <span class="ver" id="ver-nur-kalkani">v4.3.0</span>
+            <span class="ver" id="ver-nur-kalkani">v4.4.0</span>
           </div>
-          <p class="who-tag">Telefonun genelini korur</p>
+          <p class="who-tag">Telefonun genelini korur · <span>Nur Guardian</span></p>
           <p class="desc">Mesajlaşmanıza dokunmadan kısa videoları (Shorts, Reels, WhatsApp Durum) kapatır, zararlı siteleri engeller ve koyduğunuz kuralları bozmanızı zorlaştırır.</p>
           <ul class="features">
             <li><strong>1 Dakikada Kurulum:</strong> Bilgisayar gerekmez, hiçbir hesabınız silinmez.</li>
@@ -599,7 +638,7 @@
         <div>
           <div class="card-head">
             <h2 class="app-title">🌐 Nur Tarayıcı</h2>
-            <span class="ver" id="ver-nur-browser">v2.9.0</span>
+            <span class="ver" id="ver-nur-browser">v2.10.0</span>
           </div>
           <p class="who-tag">Temiz ve az internet harcayan tarayıcı</p>
           <p class="desc">Sayfalardaki uygunsuz resim ve videoları telefonunuzun içinde otomatik gizler, reklamları kapatır ve internet paketinizi korur.</p>
@@ -621,7 +660,7 @@
         <div>
           <div class="card-head">
             <h2 class="app-title">🎬 YtLow</h2>
-            <span class="ver" id="ver-ytlow">v2.2.2</span>
+            <span class="ver" id="ver-ytlow">v2.2.3</span>
           </div>
           <p class="who-tag">Reklamsız ve internetsiz YouTube oynatıcı</p>
           <p class="desc">Ders videolarını küçük boyutta indirip internetsiz izlemenizi, sohbet ve podcast yayınlarını ekran kapalıyken dinlemenizi sağlar.</p>
@@ -643,10 +682,10 @@
     <!-- Full Linux Download & Simple Guide Section -->
     <section class="linux-card" id="linuxSection" aria-label="Nur Guardian Linux İndirme ve Kurulum">
       <div class="card-head" style="flex-wrap:wrap;">
-        <h2 class="app-title">🐧 Nur Guardian (Linux Bilgisayar)</h2>
-        <span class="ver" id="ver-nur-kalkan-linux">v0.9.7</span>
+        <h2 class="app-title">🐧 Nur Guardian (Linux Bilgisayar &amp; Firefox)</h2>
+        <span class="ver" id="ver-nur-kalkan-linux">v0.9.9</span>
       </div>
-      <p class="who-tag">Ubuntu, Linux Mint ve Debian bilgisayarlar için</p>
+      <p class="who-tag">Nur Kalkanı'nın Ubuntu, Linux Mint ve Debian bilgisayar sürümü</p>
       <p class="desc">
         Bilgisayarda zararlı siteleri kapatır, ikinci veya kaçak tarayıcı kurarak kuralı atlatmayı engeller ve gece belirlediğiniz saatte bilgisayarı dinlendirir. <strong>Önce 5 dakikalık güvenli deneme</strong> yapabilirsiniz; süre dolunca her şey kendiliğinden açılır.
       </p>
@@ -684,7 +723,8 @@
       <details class="faq" style="margin-top:14px;margin-bottom:0;">
         <summary>Linux için diğer faydalı komutlar ve görsel ekran</summary>
         <ul>
-          <li><strong>Görsel pencereyi aç:</strong> <code>nur-kalkan-gui</code></li>
+          <li><strong>Görsel pencereyi aç (filtre sıkılığı ve kısa video seçenekleri):</strong> <code>nur-kalkan-gui</code></li>
+          <li><strong>Windows + Linux (çift sistem) şifresiz Windows açılış onarımı:</strong> <code>sudo nur-kalkan repair-grub-dualboot</code></li>
           <li><strong>Terminalden kurulum (dosyayı indirdikten sonra):</strong> <code>sudo apt install ./nur-kalkan_*.deb</code></li>
           <li><strong>Güvenilir Ortağım'dan izin iste:</strong> <code>nur-kalkan request-approval --help</code></li>
           <li><strong>İstemezseniz kaldırma:</strong> <code>sudo apt remove nur-kalkan</code> (önce kilitleri kendisi açar).</li>
@@ -744,6 +784,15 @@
         <li>İnen dosyaya dokunun. Android <em>“Bilinmeyen uygulama”</em> veya <em>“Bu kaynaktan yüklemeye izin ver”</em> uyarısı gösterebilir — bu, Play Store dışından indirilen her uygulama için Android'in standart sorusudur. <strong>Ayarlar → İzin ver → Yükle</strong> demeniz yeterlidir.</li>
         <li>Uygulamayı açın ve ekrandaki 1 dakikalık rehberi takip edin. Yeni sürüm çıktığında uygulama içinden kendisi haber verir.</li>
       </ol>
+      <div class="restricted-guide" aria-label="Android 13, 14 ve 15 Kısıtlı Ayarlar Rehberi">
+        <h3>Android 13–15 Telefonlarda “Kısıtlı Ayar” Der İse (Nur Kalkanı İçin 10 Saniye)</h3>
+        <p style="margin:0;font-size:14px;color:#cbd5e1;">Yeni Samsung, Xiaomi ve Pixel telefonlar Erişilebilirlik düğmesini ilk seferde soluk gösterebilir. Uygulama içindeki tek tuşlu kısayolla veya şu 3 adımla hemen açılır:</p>
+        <div class="restricted-mock">
+          <div class="rmock-step"><strong>1.</strong> Erişilebilirlik ekranında soluk görünen <strong>Nur Kalkanı</strong> satırına bir kez dokunun.</div>
+          <div class="rmock-step"><strong>2.</strong> <strong>Uygulama Bilgileri</strong> ekranında sağ üstteki <span class="rmock-dots" aria-hidden="true">⋮</span> üç noktaya basın <em>(Xiaomi'de ekranın en altındaki “Daha fazla”)</em>.</div>
+          <div class="rmock-step"><strong>3.</strong> <strong>“Kısıtlı ayarlara izin ver”</strong> seçip parmak izinizi doğrulayın; artık anahtar açılır ✓</div>
+        </div>
+      </div>
       <div class="note">
         <strong>Neden ücretsiz ve reklamsız?</strong> Çünkü amaç veri toplamak veya abonelik satmak değil, ailelerin ve bireylerin telefonlarını daha huzurlu kullanmasına yardımcı olmaktır.
       </div>
@@ -800,82 +849,52 @@
 
   <script>
     const PERSONAS = {
-      student: {
+      irade: {
         painTitle: "Sizin Yaşadığınız Durum",
-        pain: "Ders videosu açıyorsunuz ama Shorts, Reels ve öneri videoları iki saatinizi alıyor. Dersin ortasında reklam çıkıyor, internet paketiniz hemen bitiyor.",
+        pain: "Haber okurken veya araştırma yaparken istemeden çıkan görüntülerden gözünüzü korumak, gece yatmadan önce kısa videolarda giden vaktinizi geri kazanmak istiyorsunuz — ama kendi koyduğunuz şifreyi zorlandığınızda yine kendiniz açıyorsunuz.",
         solTitle: "Çözüm Çok Basit",
         steps: [
-          "<strong>Nur Kalkanı:</strong> Mesajlara dokunmadan sadece Shorts ve Reels'i kapatır; tek tuşla 30/60 dk odak açar.",
-          "<strong>YtLow:</strong> Dersleri küçük boyutta indirip reklamsız ve internetsiz izletir."
+          "<strong>Nur Tarayıcı:</strong> Uygunsuz resim ve videoları internet bağlantısına göndermeden doğrudan telefonunuzun içinde kapatır.",
+          "<strong>Nur Kalkanı + Güvenilir Ortağım:</strong> Kısa videoları (Shorts, Reels, WhatsApp Durum) kapatır; güvendiğiniz bir yakınınız mesajlarınızı hiç görmeden iradenize destek olur."
         ],
-        rec: "Önerilen: 🛡️ Nur Kalkanı + 🎬 YtLow"
+        rec: "Önerilen: 🌐 Nur Tarayıcı + 🛡️ Nur Kalkanı"
       },
       parent: {
         painTitle: "Sizin Yaşadığınız Durum",
-        pain: "Her akşam “telefonu bırak” tartışması etmek istemiyorsunuz; hem çocuğunuzun okul ve mesaj işleri bozulmasın hem de zararlı içerikler uzak dursun istiyorsunuz.",
+        pain: "Her akşam “telefonu bırak” tartışması etmek istemiyorsunuz; hem çocuğunuzun okul, arama ve mesaj işleri bozulmasın hem de zararlı içerikler uzak dursun istiyorsunuz.",
         solTitle: "Çözüm Çok Basit",
         steps: [
-          "<strong>Nur Kalkanı:</strong> EBA, okul grupları ve aramalar hep açık kalır; uyku saatinde oyun ve kısa videolar sakinçe dinlenir.",
+          "<strong>Nur Kalkanı:</strong> Okul grupları, harita ve aramalar hep açık kalır; uyku saatinde oyun ve kısa videolar sakince dinlenmeye geçer.",
           "<strong>Nur Tarayıcı:</strong> Uygunsuz görüntüleri telefonun içinde otomatik gizler; site başına günlük dakika sınırı koyabilirsiniz."
         ],
         rec: "Önerilen: 🛡️ Nur Kalkanı + 🌐 Nur Tarayıcı"
       },
-      spiritual: {
+      student: {
         painTitle: "Sizin Yaşadığınız Durum",
-        pain: "Haber okurken veya araştırma yaparken istemeden karşılaşılan görüntülerden gözünüzü korumak, akşamları kısa videolarda heba olan vaktin bereketini geri kazanmak istiyorsunuz.",
+        pain: "Ders videosu veya sohbet açıyorsunuz ama Shorts ve yan öneriler iki saatinizi alıyor; ekran kapanınca ses kesiliyor, internet paketiniz ay ortasında bitiyor.",
         solTitle: "Çözüm Çok Basit",
         steps: [
-          "<strong>Göz Muhafazası (Nur Tarayıcı):</strong> İstemeden çıkan uygunsuz görüntüler internet bağlantısına gönderilmeden doğrudan telefonun içinde bulanıklaşır.",
-          "<strong>Kardeşle Mahremiyetli Destek (Güvenilir Ortağım):</strong> Yakın bir kardeşinizle 2 saniyede karekod okutup eşleşin; ekranınızı ve mesajlarınızı asla görmeden iradenize destek olsun."
+          "<strong>YtLow:</strong> Dersleri küçük boyutta indirip reklamsız ve önerisiz izletir; sohbet ve podcast yayınlarını ekran kapalıyken çalar.",
+          "<strong>Nur Kalkanı:</strong> Mesajlara dokunmadan sadece kısa video akışlarını kapatır; tek tuşla 30/60 dk odak başlatır."
         ],
-        rec: "Önerilen: 🌐 Nur Tarayıcı + 🛡️ Nur Kalkanı"
-      },
-      night: {
-        painTitle: "Sizin Yaşadığınız Durum",
-        pain: "Yatmadan önce telefonu elinizden bırakamıyorsunuz. Kendi koyduğunuz şifreyi canınız sıkılınca yine kendiniz açıyorsunuz.",
-        solTitle: "Çözüm Çok Basit",
-        steps: [
-          "<strong>Güvenilir Ortağım:</strong> Bir yakınınız mesajlarınızı görmeden sadece “15 dk izin” talebinize onay verir.",
-          "<strong>Bekleme Sayacı:</strong> Kuralı hemen kapatmak yerine sizi bir süre bekletir, anlık dürtü geçer."
-        ],
-        rec: "Önerilen: 🛡️ Nur Kalkanı"
-      },
-      listen: {
-        painTitle: "Sizin Yaşadığınız Durum",
-        pain: "Yürürken veya çalışırken sohbet, seminer, podcast dinlemek istiyorsunuz; ekran kapanınca ses kesiliyor, video açık kalınca şarj ve paket bitiyor.",
-        solTitle: "Çözüm Çok Basit",
-        steps: [
-          "<strong>Sadece Ses İndirme:</strong> Uzun bir sohbet sadece birkaç MB yer kaplar.",
-          "<strong>Ekran Kapalı Dinleme:</strong> Telefonu cebinize koyun, metroda bile reklamsız ve internetsiz dinleyin."
-        ],
-        rec: "Önerilen: 🎬 YtLow"
-      },
-      quota: {
-        painTitle: "Sizin Yaşadığınız Durum",
-        pain: "Büyük fotoğraflar, otomatik reklamlar ve yüksek kaliteli videolar internet paketinizi ay ortasında bitiriyor.",
-        solTitle: "Çözüm Çok Basit",
-        steps: [
-          "<strong>Nur Tarayıcı:</strong> İsterseniz resimleri hiç indirmez; sadece bakmak istediğiniz tek resme dokununca açar.",
-          "<strong>YtLow:</strong> Videoları indirmeden önce çok az veriyle kontrol edin, küçük boyutta saklayın."
-        ],
-        rec: "Önerilen: 🌐 Nur Tarayıcı + 🎬 YtLow"
+        rec: "Önerilen: 🎬 YtLow + 🛡️ Nur Kalkanı"
       },
       linux: {
         painTitle: "Sizin Yaşadığınız Durum",
-        pain: "Bilgisayarda tarayıcı eklentileri hemen kapatılabiliyor; yeni tarayıcı kurarak kurallar aşılabiliyor.",
+        pain: "Bilgisayarda tarayıcı eklentileri kolayca kapatılabiliyor, yeni tarayıcı kurarak kurallar aşılabiliyor veya Firefox üzerinde akıcı görsel filtreleme ve kısa video kontrolü arıyorsunuz.",
         solTitle: "Çözüm Çok Basit",
         steps: [
-          "<strong>Tek Dosyayla Kurulum (.deb):</strong> İndirip çift tıklayarak Ubuntu veya Linux Mint'e kurun.",
-          "<strong>5 dk Güvenli Deneme:</strong> Beğenmezseniz 5 dakika sonra her şey kendiliğinden eski hâline döner."
+          "<strong>Görsel Kontrol Merkezi:</strong> Firefox görsel filtre sıkılığını (%75–%95), YouTube Shorts, Instagram Reels ve WhatsApp Web Durum engelini tek pencereden seçin.",
+          "<strong>Çift Sistem (Windows + Linux) Dostu:</strong> Hem Windows hem Linux normal açılışta şifresiz açılır; önce 5–10 dakikalık güvenli deneme yapabilirsiniz."
         ],
-        rec: "Önerilen: 🐧 Nur Guardian (Linux)"
+        rec: "Önerilen: 🐧 Nur Guardian (Linux & Firefox)"
       }
     };
 
     const panel = document.getElementById('personaPanel');
     const tabs = Array.from(document.querySelectorAll('.ptab'));
     function renderPersona(key, moveFocus) {
-      const p = PERSONAS[key] || PERSONAS.student;
+      const p = PERSONAS[key] || PERSONAS.irade;
       tabs.forEach(t => {
         const active = t.dataset.persona === key;
         t.setAttribute('aria-selected', active ? 'true' : 'false');
@@ -910,7 +929,7 @@
         }
       });
     });
-    renderPersona('student', false);
+    renderPersona('irade', false);
 
     // Interactive 3 live before/after demos
     const demoBlurTarget = document.getElementById('demoBlurTarget');
