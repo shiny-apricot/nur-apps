@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:47:31Z",
+  "generated_at": "2026-12-26T15:56:21Z",
   "repo": "shiny-apricot/nur-apps",
   "apps": {
     "nur-kalkani": {
@@ -11,13 +11,13 @@
       "primary_size_mb": 2.5
     },
     "nur-browser": {
-      "version": "2.12.0",
-      "tag": "nur-browser-v2.12.0",
-      "release_url": "https://github.com/shiny-apricot/nur-apps/releases/tag/nur-browser-v2.12.0",
-      "published_at": "2026-12-26T12:11:42Z",
-      "primary_apk_url": "https://github.com/shiny-apricot/nur-apps/releases/download/nur-browser-v2.12.0/Nur-Browser-v2.12.0-arm64-v8a.apk",
+      "version": "2.13.0",
+      "tag": "nur-browser-v2.13.0",
+      "release_url": "https://github.com/shiny-apricot/nur-apps/releases/tag/nur-browser-v2.13.0",
+      "published_at": "2026-12-26T15:56:09Z",
+      "primary_apk_url": "https://github.com/shiny-apricot/nur-apps/releases/download/nur-browser-v2.13.0/Nur-Browser-v2.13.0-arm64-v8a.apk",
       "primary_size_mb": 39.3,
-      "arm32_apk_url": "https://github.com/shiny-apricot/nur-apps/releases/download/nur-browser-v2.12.0/Nur-Browser-v2.12.0-armeabi-v7a.apk"
+      "arm32_apk_url": "https://github.com/shiny-apricot/nur-apps/releases/download/nur-browser-v2.13.0/Nur-Browser-v2.13.0-armeabi-v7a.apk"
     },
     "ytlow": {
       "version": "2.3.0",
