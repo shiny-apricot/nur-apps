@@ -580,7 +580,7 @@
         <div>
           <div class="card-head">
             <h2 class="app-title">🛡️ Nur Kalkanı</h2>
-            <span class="ver" id="ver-nur-kalkani">v4.7.0</span>
+            <span class="ver" id="ver-nur-kalkani">v4.8.1</span>
           </div>
           <p class="who-tag">Telefonun genelini korur · <span>Nur Guardian</span></p>
           <p class="desc">Mesajlaşmanıza dokunmadan kısa videoları (Shorts, Reels, WhatsApp Durum) kapatır, zararlı siteleri engeller ve koyduğunuz kuralları bozmanızı zorlaştırır.</p>
@@ -601,7 +601,7 @@
         <div>
           <div class="card-head">
             <h2 class="app-title">🌐 Nur Tarayıcı</h2>
-            <span class="ver" id="ver-nur-browser">v2.13.0</span>
+            <span class="ver" id="ver-nur-browser">v2.14.1</span>
           </div>
           <p class="who-tag">Temiz ve az internet harcayan tarayıcı</p>
           <p class="desc">Sayfalardaki uygunsuz resim ve videoları telefonunuzun içinde otomatik gizler, reklamları kapatır ve internet paketinizi korur.</p>
@@ -623,7 +623,7 @@
         <div>
           <div class="card-head">
             <h2 class="app-title">🎬 YtLow</h2>
-            <span class="ver" id="ver-ytlow">v2.3.0</span>
+            <span class="ver" id="ver-ytlow">v2.4.1</span>
           </div>
           <p class="who-tag">Reklamsız ve internetsiz YouTube oynatıcı</p>
           <p class="desc">Ders videolarını küçük boyutta indirip internetsiz izlemenizi; podcast, röportaj ve sesli kitapları ekran kapalıyken dinlemenizi sağlar.</p>
@@ -648,7 +648,7 @@
         <div style="flex:1 1 320px;">
           <div class="card-head" style="margin-bottom:4px;gap:8px;justify-content:flex-start;">
             <h2 class="app-title" style="font-size:18px;">🐧 Nur Guardian (Linux &amp; Firefox)</h2>
-            <span class="ver" id="ver-nur-kalkan-linux">v1.0.0</span>
+            <span class="ver" id="ver-nur-kalkan-linux">v1.2.1</span>
           </div>
           <p class="desc" style="margin:0;font-size:13.5px;">
             Ubuntu, Linux Mint ve Debian bilgisayarlar için sabit DNS, Firefox görsel koruma seviyeleri, kısa video engeli ve 10 dk güvenli deneme.
@@ -925,7 +925,11 @@
           if (tarBtn && lx.tar_url) tarBtn.href = lx.tar_url;
           const lxMeta = document.getElementById('meta-nur-kalkan-linux');
           if (lxMeta && lx.deb_url) {
-            const sz = lx.deb_size_kb ? ' (' + lx.deb_size_kb + ' KB)' : '';
+            const sz = lx.deb_size_kb
+              ? (lx.deb_size_kb >= 1024
+                  ? ' (' + (lx.deb_size_kb / 1024).toFixed(1) + ' MB)'
+                  : ' (' + lx.deb_size_kb + ' KB)')
+              : '';
             lxMeta.innerHTML = 'İndirdiğiniz <code>.deb</code> dosyasına çift tıklayıp <strong>Kur</strong> demeniz yeterli' + sz + ' · <a href="' + lx.deb_url + '.sha256">Güvenlik Özeti</a>';
           }
         }
